@@ -1,0 +1,1788 @@
+AI4U Episode 9
+1
+00:00:12.475 --> 00:00:15.085
+Welcome back to another awesome episode of AI for You.
+
+2
+00:00:15.145 --> 00:00:17.245
+I'm Phillip Maiman, joined by Chris Huntley.
+
+3
+00:00:17.505 --> 00:00:20.005
+Uh, and today we have the wonderful pleasure
+
+4
+00:00:20.005 --> 00:00:23.325
+of interviewing my daughter, the beautiful and amazing
+
+5
+00:00:23.325 --> 00:00:25.085
+and highly accomplished Stella Hyman.
+
+6
+00:00:25.085 --> 00:00:27.645
+Stella is a, a sophomore at Harvard,
+
+7
+00:00:27.905 --> 00:00:29.845
+double majoring in economics and English.
+
+8
+00:00:29.845 --> 00:00:31.965
+She's also taken courses in computer science,
+
+9
+00:00:31.965 --> 00:00:33.685
+psychology, all sorts of other things.
+
+10
+00:00:33.945 --> 00:00:35.965
+Uh, we'll get into a lot of the amazing things she's done.
+
+11
+00:00:35.975 --> 00:00:38.285
+Let's start with, um, ai, one
+
+12
+00:00:38.405 --> 00:00:41.965
+of the things Stella has done was a hackathon where she won
+
+13
+00:00:42.345 --> 00:00:45.005
+for AI for mental health.
+
+14
+00:00:45.385 --> 00:00:48.405
+Is that right? Walk us through that, uh, that experience
+
+15
+00:00:48.405 --> 00:00:50.885
+and what, what motivated you to, to focus ai?
+
+16
+00:00:50.885 --> 00:00:53.645
+Because we, there's a lot of news, right, about AI
+
+17
+00:00:53.645 --> 00:00:55.485
+and mental health, usually in the negative, right?
+
+18
+00:00:55.665 --> 00:00:59.285
+People with mental health, health issues use ai
+
+19
+00:00:59.305 --> 00:01:01.805
+and then sometimes it exacerbates their problems.
+
+20
+00:01:01.865 --> 00:01:03.485
+Um, unfortunately, but, you know,
+
+21
+00:01:03.485 --> 00:01:04.725
+it's a large sample and so on.
+
+22
+00:01:05.025 --> 00:01:06.525
+But you took a different approach.
+
+23
+00:01:07.235 --> 00:01:09.325
+Yeah. So I was working with, I,
+
+24
+00:01:09.605 --> 00:01:11.205
+I suffer from chronic migraine.
+
+25
+00:01:11.205 --> 00:01:13.405
+I've had migraines consistently from almost four years
+
+26
+00:01:13.625 --> 00:01:14.685
+all the time, every day.
+
+27
+00:01:15.345 --> 00:01:17.645
+Um, and I think the hard part is first
+
+28
+00:01:17.645 --> 00:01:18.965
+having the pain, but it's okay.
+
+29
+00:01:18.965 --> 00:01:20.125
+You get, you get used to it.
+
+30
+00:01:20.565 --> 00:01:22.685
+I think it's hard to explain to other people
+
+31
+00:01:22.685 --> 00:01:24.245
+because with this condition
+
+32
+00:01:24.245 --> 00:01:25.725
+and many other invisible conditions,
+
+33
+00:01:25.745 --> 00:01:26.885
+you can't really see them.
+
+34
+00:01:27.145 --> 00:01:29.045
+And I had a hard time understanding that for myself.
+
+35
+00:01:29.045 --> 00:01:30.205
+Like, it's not like there's like any,
+
+36
+00:01:30.205 --> 00:01:31.645
+like a bruise down my head
+
+37
+00:01:31.645 --> 00:01:33.165
+or anything to show that I'm in pain.
+
+38
+00:01:33.585 --> 00:01:36.125
+So I had a hard time communicating that to people at first.
+
+39
+00:01:36.505 --> 00:01:38.485
+And then I think communicating it to myself too,
+
+40
+00:01:38.485 --> 00:01:41.285
+like I look in the mirror and I don't look any sort of ill
+
+41
+00:01:41.285 --> 00:01:43.525
+or sick or pained most of the time.
+
+42
+00:01:44.105 --> 00:01:46.805
+Um, but I think that by using ai,
+
+43
+00:01:46.925 --> 00:01:50.445
+I trained this specific chat, GBT chat to act
+
+44
+00:01:50.445 --> 00:01:52.365
+as though someone was having a migraine.
+
+45
+00:01:52.625 --> 00:01:54.285
+And you go through different levels of pain.
+
+46
+00:01:54.345 --> 00:01:57.685
+So I go through the classic level 10 pain scale,
+
+47
+00:01:57.985 --> 00:02:00.165
+and I had the chat GBT respond by saying, okay,
+
+48
+00:02:00.185 --> 00:02:02.685
+I'm seeing something visual now my pain is up to a five.
+
+49
+00:02:02.875 --> 00:02:05.845
+Sometimes the, the language would have some ellipses
+
+50
+00:02:05.845 --> 00:02:07.165
+and it would break, and it would be a little bit slower.
+
+51
+00:02:07.285 --> 00:02:08.525
+I would say now I'm at an eight,
+
+52
+00:02:08.525 --> 00:02:09.885
+I'm having a hard time processing.
+
+53
+00:02:09.905 --> 00:02:11.845
+I'm not really remembering. Can you ask me that again?
+
+54
+00:02:12.185 --> 00:02:14.605
+Um, and you kinda just communicate with a che BT
+
+55
+00:02:14.625 --> 00:02:16.765
+that's pretending to have a migraine.
+
+56
+00:02:16.905 --> 00:02:18.405
+And I think that it,
+
+57
+00:02:18.505 --> 00:02:20.325
+it has helped the people I've showed it to.
+
+58
+00:02:21.025 --> 00:02:23.285
+Um, I was, I was really honored to win the award of,
+
+59
+00:02:23.285 --> 00:02:25.005
+of top miscellaneous hackathon project.
+
+60
+00:02:25.545 --> 00:02:28.485
+Um, but I think that it helped me a lot too, understand
+
+61
+00:02:28.485 --> 00:02:31.245
+that sometimes the, the pain does interact,
+
+62
+00:02:31.245 --> 00:02:33.005
+interrupt the way you carry yourself
+
+63
+00:02:33.005 --> 00:02:34.205
+and the conversations you have.
+
+64
+00:02:34.625 --> 00:02:36.125
+Um, and I think it was just really interesting
+
+65
+00:02:36.125 --> 00:02:37.645
+to use like AI for good.
+
+66
+00:02:38.115 --> 00:02:39.165
+Yeah. Which is the motto
+
+67
+00:02:39.185 --> 00:02:41.845
+of our AI tech institute AI for the greater Good.
+
+68
+00:02:41.995 --> 00:02:43.885
+Nice plug. Thank you. Thank you. Thank you.
+
+69
+00:02:44.265 --> 00:02:46.005
+Um, and what's interesting, so there's a lot
+
+70
+00:02:46.005 --> 00:02:47.685
+of AI mental health apps, right?
+
+71
+00:02:47.685 --> 00:02:49.605
+That you chat to try to make yourself feel better.
+
+72
+00:02:49.635 --> 00:02:51.045
+Your approach was different. It was to try
+
+73
+00:02:51.045 --> 00:02:52.965
+to help other people feel empathy for the ones
+
+74
+00:02:52.965 --> 00:02:54.765
+who have these hidden diseases.
+
+75
+00:02:54.785 --> 00:02:57.405
+You, you, uh, now you haven't expanded that
+
+76
+00:02:57.405 --> 00:02:59.045
+to a startup, is that right? I have, have
+
+77
+00:02:59.045 --> 00:03:00.045
+Not. But
+
+78
+00:03:00.045 --> 00:03:02.885
+you are, uh, deeply involved in the startup community.
+
+79
+00:03:03.145 --> 00:03:06.645
+Um, Chris invited us to the Angel Investors Forum recently.
+
+80
+00:03:06.645 --> 00:03:10.765
+That was fantastic. Um, talk about how you use ai,
+
+81
+00:03:11.745 --> 00:03:14.125
+uh, to further your entrepreneurial goals
+
+82
+00:03:14.145 --> 00:03:16.605
+and where do you see that kind of, um, connection
+
+83
+00:03:16.605 --> 00:03:17.765
+and, and and growth?
+
+84
+00:03:18.515 --> 00:03:20.525
+Yeah, I think AI is incredible for that.
+
+85
+00:03:20.595 --> 00:03:22.925
+I've been looking at lovable specifically
+
+86
+00:03:22.925 --> 00:03:25.045
+to help build a website and a landing page.
+
+87
+00:03:25.585 --> 00:03:28.125
+Um, I think that it's just a fantastic tool.
+
+88
+00:03:28.185 --> 00:03:29.765
+My brother's also, he's 11.
+
+89
+00:03:29.915 --> 00:03:32.045
+He's been, I'm helping him with lovable now too.
+
+90
+00:03:32.515 --> 00:03:36.245
+He's creating a top secret website that will be really soon.
+
+91
+00:03:36.995 --> 00:03:38.285
+It's really, it's really exciting.
+
+92
+00:03:38.625 --> 00:03:40.205
+Um, I think the tools are fantastic.
+
+93
+00:03:40.305 --> 00:03:43.485
+As someone who wishes they could be a great programmer
+
+94
+00:03:43.485 --> 00:03:46.165
+and a great coder, I, I realize that I'm not,
+
+95
+00:03:46.305 --> 00:03:47.845
+and I think that it's fantastic
+
+96
+00:03:47.845 --> 00:03:50.925
+that I can communicate the needs that I want for a website
+
+97
+00:03:50.925 --> 00:03:52.285
+or that I want to be created.
+
+98
+00:03:52.385 --> 00:03:53.725
+And it happens much faster
+
+99
+00:03:53.825 --> 00:03:55.605
+and much better than I could have done it.
+
+100
+00:03:56.005 --> 00:03:57.805
+I remember when I was much, much younger,
+
+101
+00:03:57.945 --> 00:04:00.165
+my dad first taught me to code with the wolf from language.
+
+102
+00:04:00.335 --> 00:04:01.405
+There would be times, and I
+
+103
+00:04:01.405 --> 00:04:02.485
+felt like the coolest person ever.
+
+104
+00:04:02.525 --> 00:04:04.085
+I was like 10 and we were sitting in his office
+
+105
+00:04:04.105 --> 00:04:08.405
+and we were on this zoom, and someone really cool would sit
+
+106
+00:04:08.405 --> 00:04:10.245
+there and be like, okay, here's what I want guys.
+
+107
+00:04:10.365 --> 00:04:11.805
+I really want this specific website.
+
+108
+00:04:11.905 --> 00:04:14.605
+And we would sit there and we'd be like, and me
+
+109
+00:04:14.625 --> 00:04:16.165
+and the three functions I knew one
+
+110
+00:04:16.165 --> 00:04:19.005
+of them being table would be like, okay, like, let's walk,
+
+111
+00:04:19.005 --> 00:04:20.205
+walk through like how we can do this.
+
+112
+00:04:20.205 --> 00:04:21.645
+And it was very interesting to talk
+
+113
+00:04:21.645 --> 00:04:23.725
+with someone coming from the very
+
+114
+00:04:23.725 --> 00:04:24.805
+limited coding background I had.
+
+115
+00:04:24.805 --> 00:04:26.685
+But of course, my dad is fantastic at it.
+
+116
+00:04:26.985 --> 00:04:29.725
+And it was interesting listening to these conversations
+
+117
+00:04:29.865 --> 00:04:31.485
+and partaking as much as I could
+
+118
+00:04:31.745 --> 00:04:33.885
+of someone communicating like in English
+
+119
+00:04:33.885 --> 00:04:36.805
+and plain English, what they wanted versus someone
+
+120
+00:04:36.865 --> 00:04:38.685
+who could say like, here's what I know how to do
+
+121
+00:04:38.685 --> 00:04:39.845
+and here's how we can create
+
+122
+00:04:39.845 --> 00:04:41.525
+that in the closest way possible.
+
+123
+00:04:41.905 --> 00:04:44.965
+Um, and I think that as I've watched AI progress
+
+124
+00:04:45.105 --> 00:04:46.885
+and also like the wolf from language
+
+125
+00:04:46.885 --> 00:04:47.885
+to 'em on LinkedIn all the
+
+126
+00:04:47.885 --> 00:04:48.885
+time, there's always something new.
+
+127
+00:04:49.445 --> 00:04:51.485
+I think that it's really cool to compare
+
+128
+00:04:51.665 --> 00:04:54.205
+how just things are way more possible.
+
+129
+00:04:54.345 --> 00:04:56.885
+And I think that if we got on that zoom now, there'd be
+
+130
+00:04:56.885 --> 00:04:58.405
+so much more, we could do so much faster.
+
+131
+00:04:58.545 --> 00:05:00.565
+We would sit there for weeks, like coding something
+
+132
+00:05:00.565 --> 00:05:02.525
+and it would still not be exactly what they wanted
+
+133
+00:05:02.595 --> 00:05:04.445
+because it's just hard to make exactly
+
+134
+00:05:04.445 --> 00:05:05.445
+what you want right away.
+
+135
+00:05:05.785 --> 00:05:08.565
+Um, so yeah, I think AI specifically lovable, which is
+
+136
+00:05:08.565 --> 00:05:10.205
+what I've worked with the most, is just fantastic.
+
+137
+00:05:11.025 --> 00:05:14.285
+And Chris, what have you seen in the startup growth, um,
+
+138
+00:05:14.315 --> 00:05:16.405
+over the past few years with ai?
+
+139
+00:05:17.155 --> 00:05:20.845
+Well, uh, AI has become both the carrot and the stick.
+
+140
+00:05:22.065 --> 00:05:26.245
+So, uh, on the carrot side, uh, it's nourishing things.
+
+141
+00:05:26.275 --> 00:05:27.805
+It's making things possible
+
+142
+00:05:27.805 --> 00:05:29.645
+that weren't bef weren't possible before.
+
+143
+00:05:30.475 --> 00:05:32.565
+It's also, you know, people think of this
+
+144
+00:05:33.065 --> 00:05:35.725
+and not to be all knives out kind of thing,
+
+145
+00:05:36.185 --> 00:05:40.245
+but, um, uh, it, it really is a disruptor.
+
+146
+00:05:40.465 --> 00:05:42.925
+It, it, it takes industries as they are now
+
+147
+00:05:43.065 --> 00:05:45.005
+and sort of breaks 'em apart.
+
+148
+00:05:45.225 --> 00:05:47.285
+It takes, takes all the, the things
+
+149
+00:05:47.285 --> 00:05:48.645
+that were no longer possible.
+
+150
+00:05:48.645 --> 00:05:51.245
+So they're, they're in a particular fixed in a certain way.
+
+151
+00:05:52.105 --> 00:05:54.365
+It makes it so that everything has to shift
+
+152
+00:05:54.365 --> 00:05:55.805
+because it breaks it apart,
+
+153
+00:05:55.865 --> 00:05:58.045
+and then it reassembles it in different ways.
+
+154
+00:05:58.185 --> 00:06:00.765
+It just has to, 'cause things are very different.
+
+155
+00:06:01.465 --> 00:06:03.365
+Um, so you have,
+
+156
+00:06:03.365 --> 00:06:05.525
+before you can build things, you have to sort of disrupt
+
+157
+00:06:05.545 --> 00:06:06.685
+and take apart what's there.
+
+158
+00:06:06.795 --> 00:06:09.885
+It's, we can get into Hindu philosophy
+
+159
+00:06:10.145 --> 00:06:11.365
+and things like that if you want about this,
+
+160
+00:06:11.385 --> 00:06:13.125
+but this is the practicality of it.
+
+161
+00:06:13.265 --> 00:06:16.605
+So it affects entrepreneurship in that way,
+
+162
+00:06:17.255 --> 00:06:18.765
+which I think is, that's the carrot.
+
+163
+00:06:18.785 --> 00:06:22.085
+That's the carrot. And then the, the stick is,
+
+164
+00:06:24.015 --> 00:06:28.565
+um, uh, with ai, uh,
+
+165
+00:06:31.045 --> 00:06:35.305
+if you don't have, uh, sort of the gene to do the ai,
+
+166
+00:06:35.305 --> 00:06:38.745
+but you're still a creative person, things are getting left
+
+167
+00:06:38.745 --> 00:06:43.195
+behind because, um, uh, there are people
+
+168
+00:06:43.195 --> 00:06:45.875
+that are extremely creative and do amazing things,
+
+169
+00:06:46.055 --> 00:06:49.195
+but they don't use ai and they're getting left behind.
+
+170
+00:06:49.465 --> 00:06:53.315
+It's very quick. Um, another thing that's happening is when,
+
+171
+00:06:53.315 --> 00:06:56.955
+you know, I, I see a lot of business pitches from companies
+
+172
+00:06:56.955 --> 00:06:58.955
+that are looking to get funding.
+
+173
+00:06:59.615 --> 00:07:02.075
+And, and as soon as they touch anything with ai,
+
+174
+00:07:02.135 --> 00:07:04.195
+the conversation becomes all about ai.
+
+175
+00:07:05.015 --> 00:07:07.675
+And it no longer is about what the value is
+
+176
+00:07:07.675 --> 00:07:08.955
+that their company is providing,
+
+177
+00:07:09.485 --> 00:07:12.315
+which may have absolutely nothing to do with ai.
+
+178
+00:07:12.345 --> 00:07:14.595
+They're really just asking, how are you using ai?
+
+179
+00:07:14.595 --> 00:07:17.075
+But then they kinda get stuck on this thing.
+
+180
+00:07:17.135 --> 00:07:20.995
+So it can be somewhat of a distraction sometimes. Right.
+
+181
+00:07:21.735 --> 00:07:24.955
+Um, it's like, uh, let's talk about coding.
+
+182
+00:07:25.055 --> 00:07:27.675
+You were saying you were learning how to code good.
+
+183
+00:07:27.675 --> 00:07:32.115
+Code is good code, and the fact that it's produced by an AI
+
+184
+00:07:32.115 --> 00:07:34.515
+or produced by a human is actually kind of irrelevant.
+
+185
+00:07:34.515 --> 00:07:35.795
+The focus should be on the code.
+
+186
+00:07:36.015 --> 00:07:39.075
+And there's a lot in that same sort of creative space for
+
+187
+00:07:39.795 --> 00:07:41.275
+companies that's the same way.
+
+188
+00:07:41.575 --> 00:07:46.275
+So, uh, it can be, uh, helpful and it can also be hurtful.
+
+189
+00:07:46.275 --> 00:07:47.515
+Good distraction. Do
+
+190
+00:07:47.515 --> 00:07:49.835
+You see, like, um, both of you, when, when you're,
+
+191
+00:07:49.955 --> 00:07:51.995
+'cause you're, you're also involved in like Harvard Ventures
+
+192
+00:07:51.995 --> 00:07:55.115
+and a bunch of other, um, startups, circles, both
+
+193
+00:07:55.115 --> 00:07:57.235
+of you are, do you see, um,
+
+194
+00:07:57.665 --> 00:08:00.355
+more startups using technical stuff because it's easy?
+
+195
+00:08:00.615 --> 00:08:02.715
+Or do you see fewer because it's easy
+
+196
+00:08:03.055 --> 00:08:04.555
+and anybody can do it, and there's no moat?
+
+197
+00:08:05.175 --> 00:08:06.315
+Oh, there's definitely more.
+
+198
+00:08:06.975 --> 00:08:08.595
+Um, but you're hearing less
+
+199
+00:08:08.595 --> 00:08:11.115
+and less of people touting it as a, some sort
+
+200
+00:08:11.115 --> 00:08:12.995
+of a competitive advantage.
+
+201
+00:08:13.105 --> 00:08:16.115
+Yeah. It's like if everybody's now, it's really a, see,
+
+202
+00:08:16.115 --> 00:08:18.875
+we're not being left behind rather than, uh,
+
+203
+00:08:18.885 --> 00:08:20.755
+we're doing this to crush the competition.
+
+204
+00:08:21.025 --> 00:08:22.315
+That makes sense. Um,
+
+205
+00:08:22.575 --> 00:08:25.915
+in my current startup cohort this year, we have a company
+
+206
+00:08:26.055 --> 00:08:30.635
+that's doing, um, uh, multilingual multicultural,
+
+207
+00:08:30.855 --> 00:08:31.915
+uh, advertising.
+
+208
+00:08:32.295 --> 00:08:33.675
+So it's, it's interesting, right?
+
+209
+00:08:34.495 --> 00:08:38.795
+Um, and uh, one of the questions that came from one
+
+210
+00:08:38.795 --> 00:08:42.355
+of the mentors early on was, well, so with ai, you know,
+
+211
+00:08:42.355 --> 00:08:47.035
+basically destroying, uh, creative work, uh,
+
+212
+00:08:47.135 --> 00:08:49.315
+making it so that everything's AI generator.
+
+213
+00:08:49.315 --> 00:08:51.955
+Where's the human in there? You know, what is your response?
+
+214
+00:08:52.575 --> 00:08:54.235
+You know, how are you gonna survive?
+
+215
+00:08:54.815 --> 00:08:56.445
+And they were afraid to give
+
+216
+00:08:56.445 --> 00:08:58.045
+what I think was the correct answer.
+
+217
+00:08:58.555 --> 00:09:03.045
+It's that, well, we're AI first, we're of that generation.
+
+218
+00:09:03.065 --> 00:09:05.445
+We have to be, if there are things
+
+219
+00:09:05.445 --> 00:09:08.165
+that are gonna be destroying everybody, that's gonna be us.
+
+220
+00:09:09.185 --> 00:09:12.365
+You what I mean? You have to have that kind of an attitude
+
+221
+00:09:12.455 --> 00:09:14.965
+where you realize, you know, just
+
+222
+00:09:14.965 --> 00:09:17.925
+because something is, uh, being lost, that doesn't mean
+
+223
+00:09:17.925 --> 00:09:20.005
+that something isn't being gained that's even better.
+
+224
+00:09:21.065 --> 00:09:23.165
+And that's, it's an attitude, right?
+
+225
+00:09:24.025 --> 00:09:26.445
+Um, I don't know, it kind of gets it.
+
+226
+00:09:26.625 --> 00:09:27.965
+Uh, so I was gonna ask this later,
+
+227
+00:09:27.965 --> 00:09:30.205
+but I think it's important to ask it now, Stella.
+
+228
+00:09:30.545 --> 00:09:34.665
+Um, well, at least I see all these news articles
+
+229
+00:09:34.665 --> 00:09:35.665
+and all these kinds of things, the popular
+
+230
+00:09:35.675 --> 00:09:37.065
+press out every day.
+
+231
+00:09:37.845 --> 00:09:40.225
+And, um, they're, they're saying
+
+232
+00:09:40.255 --> 00:09:41.785
+that people aren't getting jobs.
+
+233
+00:09:42.325 --> 00:09:45.025
+And you know, they're very down, you know, young people.
+
+234
+00:09:45.025 --> 00:09:46.105
+They're saying there, there are jobs
+
+235
+00:09:46.205 --> 00:09:47.425
+out there and all that kind of thing.
+
+236
+00:09:47.775 --> 00:09:49.265
+It's very doom and gloom.
+
+237
+00:09:50.085 --> 00:09:52.405
+Um, you don't strike me
+
+238
+00:09:52.405 --> 00:09:54.205
+as a particularly doom and gloom kind of person.
+
+239
+00:09:55.105 --> 00:09:56.925
+Uh, what are your thoughts on this?
+
+240
+00:09:57.065 --> 00:09:58.445
+Do you, are you worried about this?
+
+241
+00:09:59.405 --> 00:10:01.685
+I think that getting a job is a daunting thing.
+
+242
+00:10:01.805 --> 00:10:03.325
+I mean, we, my friends and I talk
+
+243
+00:10:03.325 --> 00:10:05.165
+and think about it a lot as sophomores, we're applying
+
+244
+00:10:05.165 --> 00:10:07.285
+to internships, and that's daunting and difficult too.
+
+245
+00:10:08.185 --> 00:10:10.765
+Um, but I, I do like to look towards the future
+
+246
+00:10:10.915 --> 00:10:12.685
+with an optimistic and hopeful view.
+
+247
+00:10:13.125 --> 00:10:15.725
+I do think that there, from my perspective, there are jobs,
+
+248
+00:10:15.825 --> 00:10:18.565
+and I do like to think that there's also positions
+
+249
+00:10:18.565 --> 00:10:19.605
+you can create for yourself.
+
+250
+00:10:19.765 --> 00:10:20.925
+I really like creative writing
+
+251
+00:10:21.105 --> 00:10:22.645
+and I'm interested in startups too.
+
+252
+00:10:23.065 --> 00:10:26.365
+Um, and I just, I, I like knowing that if, if worse comes
+
+253
+00:10:26.365 --> 00:10:29.565
+to worst, there's always something that I can, I can make
+
+254
+00:10:29.565 --> 00:10:32.005
+and I can do for myself, um, and,
+
+255
+00:10:32.065 --> 00:10:33.605
+and jobs that that will happen.
+
+256
+00:10:33.785 --> 00:10:35.605
+My my dad always says things like,
+
+257
+00:10:35.605 --> 00:10:38.125
+there are jobs you could have that don't even exist today.
+
+258
+00:10:38.505 --> 00:10:40.205
+And he's been saying that for the last 10 years.
+
+259
+00:10:40.865 --> 00:10:42.645
+So I think there's a, there's a lot coming
+
+260
+00:10:42.665 --> 00:10:44.725
+and I think there's a lot of progress that's happening
+
+261
+00:10:44.725 --> 00:10:46.925
+and more jobs that hopefully will be created
+
+262
+00:10:46.985 --> 00:10:48.285
+or that will create for ourselves.
+
+263
+00:10:49.035 --> 00:10:53.085
+Okay. So is that, uh, a matter of, uh, talent
+
+264
+00:10:53.385 --> 00:10:56.445
+or is it just opportunity, you know, um, are,
+
+265
+00:10:56.465 --> 00:10:59.125
+are some people more talented to be able to survive in this,
+
+266
+00:10:59.185 --> 00:11:00.405
+or do you think it's just a matter
+
+267
+00:11:00.405 --> 00:11:01.765
+of they're given better opportunities,
+
+268
+00:11:01.955 --> 00:11:03.205
+they see better things?
+
+269
+00:11:03.985 --> 00:11:07.125
+I'd like to offer secret option C of, of passion.
+
+270
+00:11:07.645 --> 00:11:10.885
+I good think that. I, I think that a motivational force like
+
+271
+00:11:10.885 --> 00:11:13.005
+that, that makes you excited to do what you're doing.
+
+272
+00:11:13.445 --> 00:11:15.165
+I like thinking that if you like what you do,
+
+273
+00:11:15.185 --> 00:11:16.445
+you never work a day in your life.
+
+274
+00:11:16.665 --> 00:11:18.085
+But I also think work is fun.
+
+275
+00:11:18.185 --> 00:11:19.645
+So I like go back and forth on that.
+
+276
+00:11:20.185 --> 00:11:23.805
+Um, so I think that there's, there's talent. Sure.
+
+277
+00:11:24.005 --> 00:11:25.325
+I think I'm not a great coder,
+
+278
+00:11:25.325 --> 00:11:28.325
+but I think I'm an a pretty decent prompt engineer if you
+
+279
+00:11:28.325 --> 00:11:30.565
+can say that by using AI tools.
+
+280
+00:11:31.025 --> 00:11:33.125
+So I think that there's definitely talent helps
+
+281
+00:11:33.185 --> 00:11:34.645
+and definitely opportunity is fantastic.
+
+282
+00:11:34.785 --> 00:11:37.245
+But I really do think that, especially for me
+
+283
+00:11:37.245 --> 00:11:39.205
+and the, the people that I'm lucky to surround myself with,
+
+284
+00:11:39.245 --> 00:11:40.725
+I think passion is the biggest thing.
+
+285
+00:11:41.395 --> 00:11:42.645
+Well, I, I love passion.
+
+286
+00:11:42.985 --> 00:11:46.665
+So, uh, I, so this,
+
+287
+00:11:46.665 --> 00:11:47.985
+this is not my first career.
+
+288
+00:11:48.165 --> 00:11:50.865
+You know, I had a career before I was a college professor
+
+289
+00:11:51.045 --> 00:11:52.865
+and I was scrambling around trying
+
+290
+00:11:52.865 --> 00:11:53.925
+to make money in my twenties
+
+291
+00:11:54.385 --> 00:11:56.965
+and tried all kinds of crazy things, including going
+
+292
+00:11:56.965 --> 00:11:59.205
+to work corporate for a while and whatnot.
+
+293
+00:11:59.825 --> 00:12:04.205
+And, uh, what dragged me back was a meeting,
+
+294
+00:12:04.745 --> 00:12:08.205
+uh, the company I was working at, we, the COO
+
+295
+00:12:08.205 --> 00:12:11.205
+of the company, you know, called, uh, a morning meeting.
+
+296
+00:12:11.625 --> 00:12:15.605
+And I'm there, uh, with all my peers.
+
+297
+00:12:16.465 --> 00:12:20.955
+All my peers were, um, they're my age now, right?
+
+298
+00:12:20.975 --> 00:12:22.955
+And I was in like 28 I think.
+
+299
+00:12:23.575 --> 00:12:24.635
+And so I'm sitting in this room
+
+300
+00:12:24.655 --> 00:12:26.515
+and they're talking about how, uh,
+
+301
+00:12:26.515 --> 00:12:28.115
+they're gonna go visit their grandkids
+
+302
+00:12:28.375 --> 00:12:31.075
+or so-and-so's wedding or whatever.
+
+303
+00:12:31.075 --> 00:12:32.475
+And the, the person they're talking about is not
+
+304
+00:12:32.475 --> 00:12:33.595
+like somebody that's gonna be in the wedding.
+
+305
+00:12:33.625 --> 00:12:36.475
+This is like their kid's wedding or their niece
+
+306
+00:12:36.475 --> 00:12:37.995
+or nephew's wedding or whatever.
+
+307
+00:12:38.615 --> 00:12:40.835
+And I'm just sitting at the table thinking,
+
+308
+00:12:41.515 --> 00:12:42.755
+I don't wanna be here.
+
+309
+00:12:43.825 --> 00:12:45.795
+This is weird. These are people that are,
+
+310
+00:12:46.105 --> 00:12:48.435
+they're in a very different stage of life.
+
+311
+00:12:48.975 --> 00:12:50.635
+And, uh, I wanna be
+
+312
+00:12:50.635 --> 00:12:52.995
+around things at the beginnings, not at the end.
+
+313
+00:12:53.815 --> 00:12:57.755
+And that's when I decided to go back and become an academic
+
+314
+00:12:58.015 --> 00:12:59.075
+and teach college.
+
+315
+00:12:59.975 --> 00:13:03.835
+Uh, so that my ideal thing to do in life is to sit around
+
+316
+00:13:03.835 --> 00:13:06.395
+with 20 year olds and ask them, so
+
+317
+00:13:06.395 --> 00:13:07.675
+how are you gonna change the world?
+
+318
+00:13:08.275 --> 00:13:09.965
+What is it you're gonna do? Right?
+
+319
+00:13:10.065 --> 00:13:13.565
+And kinda get them the passion going, uh, so
+
+320
+00:13:13.565 --> 00:13:15.405
+that they can do these amazing things.
+
+321
+00:13:15.665 --> 00:13:16.805
+And then we push them,
+
+322
+00:13:17.145 --> 00:13:19.285
+we give them some impossible tasks to do.
+
+323
+00:13:19.385 --> 00:13:22.645
+We push them to see You did it, you actually did that.
+
+324
+00:13:22.735 --> 00:13:23.735
+Right?
+
+325
+00:13:24.685 --> 00:13:25.885
+Tomorrow you'll be able to ask Stella.
+
+326
+00:13:26.085 --> 00:13:27.485
+'cause she'll be a 20-year-old tomorrow.
+
+327
+00:13:28.005 --> 00:13:30.005
+Tomorrow. Oh, congratulations.
+
+328
+00:13:30.075 --> 00:13:32.165
+Today's your last chance to ask her as a 19-year-old.
+
+329
+00:13:32.265 --> 00:13:33.885
+That's right. That's right.
+
+330
+00:13:34.105 --> 00:13:35.885
+So yeah, I, so the passion,
+
+331
+00:13:36.385 --> 00:13:38.485
+you've obviously had your challenges with the,
+
+332
+00:13:38.505 --> 00:13:39.685
+the migraines and stuff.
+
+333
+00:13:40.295 --> 00:13:43.405
+Again, the passion can be hard to have when you know, your,
+
+334
+00:13:43.435 --> 00:13:45.805
+your brain is hurting you, right?
+
+335
+00:13:46.385 --> 00:13:48.405
+Um, so how do you push through?
+
+336
+00:13:48.705 --> 00:13:51.205
+So how do you push through to do, uh, the things
+
+337
+00:13:51.205 --> 00:13:52.285
+that you've done are amazing?
+
+338
+00:13:52.545 --> 00:13:53.565
+I'm looking at, you know,
+
+339
+00:13:54.145 --> 00:13:55.805
+people don't, may not realize this.
+
+340
+00:13:55.805 --> 00:13:58.445
+Stella took a programming class with me in middle school.
+
+341
+00:13:59.715 --> 00:14:02.205
+Yeah. I know. She, she talks bad about her own coding
+
+342
+00:14:02.205 --> 00:14:04.845
+skills, but she's taken, she's done a lot of coding.
+
+343
+00:14:04.935 --> 00:14:07.205
+She's had published stuff like it's
+
+344
+00:14:07.875 --> 00:14:10.285
+Yeah, you published more than I did at
+
+345
+00:14:10.485 --> 00:14:11.525
+19, I gotta say that.
+
+346
+00:14:12.145 --> 00:14:15.765
+Um, yeah, I might have caught up by 22,
+
+347
+00:14:15.905 --> 00:14:17.925
+but, um, uh, yeah.
+
+348
+00:14:17.945 --> 00:14:20.045
+So anyway, I I how do you do that?
+
+349
+00:14:20.225 --> 00:14:22.525
+How do you push through in order to keep
+
+350
+00:14:22.525 --> 00:14:26.045
+that passion going even as things around you are,
+
+351
+00:14:26.105 --> 00:14:27.325
+are telling you not to do it?
+
+352
+00:14:28.205 --> 00:14:30.365
+I think that I, I feel lucky a lot
+
+353
+00:14:30.365 --> 00:14:33.445
+because the, the pain isn't the same all of the time.
+
+354
+00:14:33.625 --> 00:14:34.885
+So I had a hard time at first
+
+355
+00:14:35.125 --> 00:14:37.005
+'cause I was like, wow, like now it hurts in this different
+
+356
+00:14:37.005 --> 00:14:38.165
+place and I don't know what to do about that.
+
+357
+00:14:38.625 --> 00:14:40.405
+But then I realized it doesn't hurt in
+
+358
+00:14:40.405 --> 00:14:42.445
+that original place anymore, and that was great.
+
+359
+00:14:44.545 --> 00:14:46.965
+So instead of waking up every day, like, man, like now,
+
+360
+00:14:46.965 --> 00:14:49.845
+like my whole left side is like numb and it hurts so bad.
+
+361
+00:14:49.865 --> 00:14:51.965
+I'm like, well, my right side feels fantastic.
+
+362
+00:14:52.425 --> 00:14:54.165
+And I was, that hurt me all day yesterday.
+
+363
+00:14:54.585 --> 00:14:57.645
+So I think that I also, it, it grounds me a lot.
+
+364
+00:14:58.045 --> 00:14:59.485
+I think that before the,
+
+365
+00:14:59.545 --> 00:15:02.405
+the migraines I would spiral and overthink a lot.
+
+366
+00:15:02.665 --> 00:15:04.325
+I'm not sure if it was just a lot of free time,
+
+367
+00:15:04.665 --> 00:15:06.565
+but I would overthink everything.
+
+368
+00:15:07.145 --> 00:15:09.085
+And there was this quote I found recently that says,
+
+369
+00:15:09.505 --> 00:15:10.525
+be where your feet are.
+
+370
+00:15:10.865 --> 00:15:13.445
+And I like that a lot. I think that the migraine, maybe
+
+371
+00:15:13.445 --> 00:15:15.685
+because it feels physically heavy, um,
+
+372
+00:15:15.825 --> 00:15:17.645
+or it's, it's just like, it makes you feel
+
+373
+00:15:17.665 --> 00:15:20.085
+so present in this moment because that's where the pain is
+
+374
+00:15:20.085 --> 00:15:21.485
+because you, I also think it's
+
+375
+00:15:21.485 --> 00:15:22.685
+everything that you forget pain.
+
+376
+00:15:22.915 --> 00:15:24.005
+Like people forget the pain
+
+377
+00:15:24.005 --> 00:15:25.845
+of childbirth and things like that.
+
+378
+00:15:25.905 --> 00:15:27.205
+So I like, it's also hard
+
+379
+00:15:27.205 --> 00:15:29.605
+to compare pain across multiple days.
+
+380
+00:15:29.785 --> 00:15:32.125
+But anyway, I think it makes me feel really grounded.
+
+381
+00:15:32.185 --> 00:15:33.965
+And I, I notice a lot more things.
+
+382
+00:15:34.685 --> 00:15:36.555
+There are times when it's my worst migraine
+
+383
+00:15:36.555 --> 00:15:39.955
+and I'm walking outside and I lose storage in my phone
+
+384
+00:15:39.955 --> 00:15:41.435
+because everywhere I look just looks
+
+385
+00:15:41.435 --> 00:15:42.915
+so beautiful and I want a photo of it.
+
+386
+00:15:43.025 --> 00:15:44.195
+There's some photos, it's,
+
+387
+00:15:44.195 --> 00:15:46.355
+it's like a zoomed in brick on the floor
+
+388
+00:15:46.355 --> 00:15:48.195
+and I'm like, guys, like there's a heart in there.
+
+389
+00:15:48.295 --> 00:15:49.955
+You don't see. It's cool, but it's there. It's cool.
+
+390
+00:15:50.015 --> 00:15:52.395
+Um, so I think that there's a lot of beauty in it too.
+
+391
+00:15:52.895 --> 00:15:57.235
+So I actually, uh, there's research out there
+
+392
+00:15:57.235 --> 00:15:58.675
+that shows the best way
+
+393
+00:15:58.815 --> 00:16:02.715
+to improve your health while taking a walk is not
+
+394
+00:16:02.715 --> 00:16:06.355
+to walk faster, is not to go up and down more hills.
+
+395
+00:16:07.065 --> 00:16:09.395
+It's to include some period in the walk
+
+396
+00:16:09.525 --> 00:16:11.395
+where you feel a sense of awe.
+
+397
+00:16:12.765 --> 00:16:14.205
+Ian Fish's just looking at a squirrel
+
+398
+00:16:14.985 --> 00:16:17.525
+and realizing, oh, that's a black squirrel.
+
+399
+00:16:17.985 --> 00:16:20.005
+Oh, I think I saw an orange one the other day.
+
+400
+00:16:20.005 --> 00:16:22.765
+You know, whatever that is, whatever that sense of awe,
+
+401
+00:16:22.765 --> 00:16:24.885
+somehow that changes your health in a way
+
+402
+00:16:24.885 --> 00:16:26.165
+that nothing else fundamentally.
+
+403
+00:16:26.165 --> 00:16:28.885
+And that's what you're describing is that you find the,
+
+404
+00:16:28.905 --> 00:16:30.685
+you try to seek out the sense of awe
+
+405
+00:16:30.685 --> 00:16:32.965
+and that'll fight off the, you know,
+
+406
+00:16:33.205 --> 00:16:34.805
+whatever's going on with you at the time.
+
+407
+00:16:35.705 --> 00:16:37.645
+Stella, one more question for this episode for you.
+
+408
+00:16:37.665 --> 00:16:39.525
+You mentioned quotes and you mentioned, uh, resilience
+
+409
+00:16:39.705 --> 00:16:40.965
+and, um, one
+
+410
+00:16:40.965 --> 00:16:43.285
+of the things Stella does also is comedy and writing.
+
+411
+00:16:43.625 --> 00:16:45.765
+Um, tell us about, uh, AI and comedy.
+
+412
+00:16:47.525 --> 00:16:49.815
+Okay, I found this quote the other day,
+
+413
+00:16:49.955 --> 00:16:51.975
+and it's, I've never laughed at a quote
+
+414
+00:16:52.075 --> 00:16:53.095
+for three days straight.
+
+415
+00:16:53.155 --> 00:16:54.815
+And it's been five days since,
+
+416
+00:16:54.815 --> 00:16:56.135
+and I'm still laughing about it.
+
+417
+00:16:56.855 --> 00:16:59.135
+I wanted to, I had the need
+
+418
+00:16:59.155 --> 00:17:02.015
+and the strong desire for a quote about motivation
+
+419
+00:17:02.205 --> 00:17:05.295
+because I had grown tired of the winter and the cold.
+
+420
+00:17:05.515 --> 00:17:06.535
+And I decided that I wasn't
+
+421
+00:17:06.535 --> 00:17:07.655
+gonna wear a coat from here on out.
+
+422
+00:17:07.655 --> 00:17:10.375
+And I wanted to finish this statement to my friends,
+
+423
+00:17:10.795 --> 00:17:12.375
+but with it, a motivational quote.
+
+424
+00:17:12.835 --> 00:17:16.335
+So I found this one from Google AI that said,
+
+425
+00:17:17.045 --> 00:17:20.935
+excuses are merely nails used to build a house of failure.
+
+426
+00:17:21.635 --> 00:17:23.335
+And I think it's hilarious.
+
+427
+00:17:25.085 --> 00:17:28.855
+Well, it's gotta be German. It's gotta be German. Yes.
+
+428
+00:17:29.285 --> 00:17:32.935
+It's not German. It's Russian. That's awesome. Yes.
+
+429
+00:17:34.035 --> 00:17:37.295
+And I at first asked AI Google, I was like,
+
+430
+00:17:37.295 --> 00:17:38.375
+Hey, who made this quilt?
+
+431
+00:17:38.375 --> 00:17:40.775
+This is fantastic. And it was like, oh, sella, like,
+
+432
+00:17:40.855 --> 00:17:41.975
+I can't tell you the source.
+
+433
+00:17:42.085 --> 00:17:43.895
+It's been attributed to many different people.
+
+434
+00:17:44.155 --> 00:17:46.175
+And then I just googled it again on the way here,
+
+435
+00:17:46.435 --> 00:17:47.575
+and it is credit to someone,
+
+436
+00:17:47.795 --> 00:17:49.965
+but Google AI put a twist on it.
+
+437
+00:17:50.145 --> 00:17:51.165
+The original quote is,
+
+438
+00:17:51.355 --> 00:17:53.685
+excuses are nails used to build a house of failure?
+
+439
+00:17:53.905 --> 00:17:57.205
+And the AI quote that I got was, excuses are merely Nails,
+
+440
+00:17:57.425 --> 00:17:59.085
+and I think it's much better. Right.
+
+441
+00:17:59.745 --> 00:18:02.885
+Oh, and it, it added a little bit of tone to it. Yeah.
+
+442
+00:18:03.245 --> 00:18:06.165
+Interesting. Yeah. Little snark. Yeah. Yeah.
+
+443
+00:18:06.165 --> 00:18:08.285
+That's great. Yeah. House
+
+444
+00:18:08.305 --> 00:18:09.305
+Of Failure. Well,
+
+445
+00:18:09.305 --> 00:18:10.445
+thanks for joining us though.
+
+446
+00:18:10.445 --> 00:18:13.765
+We'll see you in a few seconds for another episode. Yes.
+
+447
+00:18:13.765 --> 00:18:14.405
+Thanks so much.

@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Podcast short-form clip candidates",
+  "type": "object",
+  "required": ["episode_overview", "candidate_count", "top_candidates"],
+  "properties": {
+    "episode_overview": {
+      "type": "object",
+      "required": ["source_file", "estimated_duration_seconds", "speaker_names", "topic_keywords"],
+      "properties": {
+        "source_file": {"type": "string"},
+        "estimated_duration_seconds": {"type": "number"},
+        "speaker_names": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "speaker_profiles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {"type": "string"},
+              "title": {"type": "string"},
+              "nickname": {"type": "string"},
+              "role": {"type": "string"}
+            },
+            "additionalProperties": true
+          }
+        },
+        "featured_guest": {
+          "type": ["object", "null"],
+          "properties": {
+            "name": {"type": "string"},
+            "title": {"type": "string"},
+            "nickname": {"type": "string"},
+            "role": {"type": "string"}
+          },
+          "additionalProperties": true
+        },
+        "topic_keywords": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      },
+      "additionalProperties": true
+    },
+    "candidate_count": {"type": "integer", "minimum": 0},
+    "top_candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "start_timestamp",
+          "end_timestamp",
+          "duration_seconds",
+          "score",
+          "working_title",
+          "hook",
+          "excerpt",
+          "why_it_works",
+          "caption_suggestion",
+          "primary_speaker_name",
+          "speaker_confidence",
+          "speaker_attribution_reason",
+          "viral_rule_summary",
+          "viral_rule_scores",
+          "viral_rule_matches",
+          "instagram_caption",
+          "pinned_comment",
+          "end_card_text",
+          "description_cta"
+        ],
+        "properties": {
+          "start_timestamp": {"type": "string"},
+          "end_timestamp": {"type": "string"},
+          "duration_seconds": {"type": "number"},
+          "score": {"type": "number"},
+          "working_title": {"type": "string"},
+          "hook": {"type": "string"},
+          "excerpt": {"type": "string"},
+          "why_it_works": {"type": "string"},
+          "caption_suggestion": {"type": "string"},
+          "primary_speaker_name": {"type": "string"},
+          "primary_speaker_role": {"type": "string"},
+          "speaker_confidence": {"type": "string"},
+          "speaker_attribution_reason": {"type": "string"},
+          "viral_rule_summary": {"type": "string"},
+          "viral_rule_scores": {
+            "type": "object",
+            "additionalProperties": {"type": "number"}
+          },
+          "viral_rule_matches": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "instagram_caption": {"type": "string"},
+          "pinned_comment": {"type": "string"},
+          "end_card_text": {"type": "string"},
+          "description_cta": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

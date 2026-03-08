@@ -1,0 +1,113 @@
+{
+  "$schema": "../../.github/skills/review/assets/review_hints.schema.json",
+  "domain_context": "Podcast transcript analysis for short-form video clip selection. The skill reads a raw episode transcript, scores candidate clips against hook/insight criteria, and outputs a ranked shortlist with timecodes for editors.",
+  "extra_assumption_signals": [
+    "\\b(timestamp[s]?\\b|hh:mm|mm:ss)\\b",
+    "\\b(speaker label[s]?|speaker name[s]?)\\b",
+    "\\b(native|fluent|clear)\\b.{0,20}\\b(english|language)\\b",
+    "\\b(no (noise|overlap|crosstalk|filler|ads|sponsor))\\b",
+    "\\b(speakers\\.json|branding\\.md|clip_candidate_rules\\.md)\\b",
+    "\\b(single (host|speaker))\\b"
+  ],
+  "extra_landmines": [
+    {
+      "name": "SPONSOR-SEGMENT",
+      "severity": "high",
+      "category": "content-contamination",
+      "description": "Mid-roll or pre-roll sponsor/advertisement reads score well on 'explanation' and 'how-to' criteria and are selected as clip candidates.",
+      "trigger_condition": "Episode contains a sponsor read (typically 30–120 s) using authoritative or instructional language.",
+      "impact": "A commercial segment is included in the final clip list and handed to editors as a content recommendation.",
+      "detectability": "Easy for human review; hard for heuristic scripts.",
+      "suggested_safeguard": "Add a sponsor-segment filter that matches phrases like 'brought to you by', 'use code', 'link in bio', 'discount', 'promo code' and deprioritises those windows.",
+      "detection_signals": ["sponsor", "ad\\b", "advertisement", "commercial", "promo", "discount"],
+      "universal": false
+    },
+    {
+      "name": "MULTI-HOST-CROSSTALK",
+      "severity": "high",
+      "category": "speaker-attribution",
+      "description": "Two speakers talk over each other or alternate in very short turns; speaker attribution and clip boundaries break down.",
+      "trigger_condition": "Transcript has interleaved speaker turns shorter than 2 sentences within the same clip window.",
+      "impact": "Clip boundaries split mid-exchange; attributed speaker is the dominant voice by line count, not by who delivered the hook.",
+      "detectability": "Medium — visible in transcript but not in scoring output.",
+      "suggested_safeguard": "Detect turn density > 3 per 10-second window and mark those clips as 'high-crosstalk — review boundary manually'.",
+      "detection_signals": ["speaker", "host", "guest", "attribution", "speaker label", "crosstalk"],
+      "universal": false
+    },
+    {
+      "name": "LANGUAGE-MISMATCH",
+      "severity": "high",
+      "category": "language-assumption",
+      "description": "Skill assumes English input but receives a mixed-language or non-English transcript.",
+      "trigger_condition": "Transcript contains substantial text in a language other than English, or code-switches mid-sentence.",
+      "impact": "Hook-phrase dictionaries yield no matches; scoring collapses to near-zero; all clips are rated equally (and poorly).",
+      "detectability": "Hard — low scores look like a low-quality episode, not a language mismatch.",
+      "suggested_safeguard": "Run a lightweight language-detection check on the first 500 words; warn and offer to continue or abort.",
+      "detection_signals": ["english", "language", "hook phrase", "phrase dict", "keyword"],
+      "universal": false
+    },
+    {
+      "name": "NO-TIMESTAMP-INPUT",
+      "severity": "medium",
+      "category": "boundary-precision",
+      "description": "Transcript has no timestamps; clip boundary suggestions are approximate but the output does not clearly mark them as such.",
+      "trigger_condition": "Input is a raw text transcript without HH:MM:SS or SRT-style timestamps.",
+      "impact": "Editors receive start/end positions that are not tied to real timecodes, causing sync issues in editing software.",
+      "detectability": "Easy — absence of timestamps is visible in the first 5 lines of input.",
+      "suggested_safeguard": "Detect timestamp presence in the first 10 lines; if absent, stamp every clip recommendation with '⚠ approximate boundary — no timecodes in source'.",
+      "detection_signals": ["timestamp", "timecode", "hh:mm", "srt", "boundary"],
+      "universal": false
+    },
+    {
+      "name": "STALE-SPEAKER-ASSET",
+      "severity": "medium",
+      "category": "knowledge-drift",
+      "description": "Speaker list is outdated: a new guest or host appears whose name is not in speakers.json, causing attribution to fall back to a guess.",
+      "trigger_condition": "A new guest or host appears whose name is not in speakers.json.",
+      "impact": "Attribution for the new speaker defaults to heuristic guess or is left blank; CTA links may be wrong or broken.",
+      "detectability": "Hard without a comparison baseline.",
+      "suggested_safeguard": "Include a `last_updated` field in speakers.json; warn if a detected speaker name has no matching entry.",
+      "detection_signals": ["speakers.json", "speaker name", "canonical name", "guest name", "host name"],
+      "universal": false
+    },
+    {
+      "name": "LONG-FORM-SOLO-MONOLOGUE",
+      "severity": "medium",
+      "category": "content-type-mismatch",
+      "description": "Episode is a solo monologue or lecture with no guest/host dynamic; selection criteria tuned for interview tension misfire.",
+      "trigger_condition": "Single speaker for > 80% of the transcript; no question-and-answer exchanges.",
+      "impact": "Clips selected for 'disagreement' or 'guest insight' signals rank poorly or are filtered; the output may be sparse or uniform.",
+      "detectability": "Medium — visible from speaker-turn distribution.",
+      "suggested_safeguard": "Detect single-speaker dominance and switch to a 'solo content' selection profile that emphasises frameworks and stories over dialogue tension.",
+      "detection_signals": ["speaker", "host", "guest", "interview", "dialogue", "exchange"],
+      "universal": false
+    },
+    {
+      "name": "EMPTY-OR-SHORT-TRANSCRIPT",
+      "severity": "medium",
+      "category": "input-integrity",
+      "description": "Input transcript exists but contains fewer words than the minimum needed for even one clip window.",
+      "trigger_condition": "Transcript is a header, a stub, a test file, or was accidentally cleared (< 200 words).",
+      "impact": "Script returns zero candidates with no explanation; agent may prompt for more candidates that cannot exist.",
+      "detectability": "Easy — word count check at load time.",
+      "suggested_safeguard": "Check word count at load; if below a minimum threshold (e.g. < 200 words), abort early with a clear message rather than returning empty results.",
+      "detection_signals": ["word count", "minimum", "parse", "transcript", "input"],
+      "universal": false
+    }
+  ],
+  "project_references": {
+    "sample_inputs": [
+      "podcast_marketing_tool/data/AI4U Episode 9.txt",
+      "podcast_marketing_tool/data/AI4U Podcast_EP 10.txt"
+    ],
+    "sample_outputs": [
+      "podcast_marketing_tool/shorts_reports/AI4U_EP10_shorts_report.md"
+    ],
+    "configs": [
+      ".github/skills/podcast-shorts-analyzer/assets/speakers.json",
+      ".github/skills/podcast-shorts-analyzer/assets/clip_candidate_rules.md",
+      ".github/skills/podcast-shorts-analyzer/assets/branding.md"
+    ],
+    "notes": "EP 10 is the most recent episode with a completed shorts report. EP 9 is included as a second input example. configs represent the full asset set the skill depends on."
+  }
+}

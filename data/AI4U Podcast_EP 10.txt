@@ -1,0 +1,2148 @@
+AI4U Podcast_EP 10
+1
+00:00:12.675 --> 00:00:16.045
+Welcome back to another awesome episode of AI for You.
+
+2
+00:00:16.265 --> 00:00:17.645
+I'm joined by Dr.
+
+3
+00:00:17.825 --> 00:00:20.165
+Jay Tao, the director of the AI and Tech Institute, Dr.
+
+4
+00:00:20.165 --> 00:00:22.045
+Chris Huntley, the director of the Entrepreneurship Center.
+
+5
+00:00:22.105 --> 00:00:23.285
+And we're interviewing again,
+
+6
+00:00:23.585 --> 00:00:25.085
+my beloved daughter, Stella Hyman.
+
+7
+00:00:25.385 --> 00:00:28.965
+Um, last time we talked about, uh, AI in the context
+
+8
+00:00:29.065 --> 00:00:31.485
+of startups and, uh, motivation.
+
+9
+00:00:31.915 --> 00:00:35.285
+This time we're going to delve more deeply into, uh,
+
+10
+00:00:35.285 --> 00:00:38.285
+more technical, uh, aspects of ai, some of the things
+
+11
+00:00:38.285 --> 00:00:39.285
+that Stella has done.
+
+12
+00:00:39.285 --> 00:00:41.825
+So Stella AI for the greater good.
+
+13
+00:00:41.825 --> 00:00:43.265
+We, we think of how AI can help us,
+
+14
+00:00:43.285 --> 00:00:44.345
+but one of the things you've done,
+
+15
+00:00:44.385 --> 00:00:45.545
+I don't think many people are aware
+
+16
+00:00:45.545 --> 00:00:49.145
+that this is even a career path, is, uh,
+
+17
+00:00:49.525 --> 00:00:50.705
+AI need to be taught.
+
+18
+00:00:50.845 --> 00:00:52.505
+And we think that they're taught through just training
+
+19
+00:00:52.505 --> 00:00:53.545
+and prompting and whatever.
+
+20
+00:00:53.765 --> 00:00:57.945
+But you had a job teaching ais to be better.
+
+21
+00:00:58.075 --> 00:00:59.105
+Right? Tell us about that.
+
+22
+00:00:59.895 --> 00:01:02.655
+I found this job from outlier AI completely
+
+23
+00:01:02.755 --> 00:01:04.095
+online, and it's great.
+
+24
+00:01:04.255 --> 00:01:07.175
+I started, I wanna say 20, 24 over the summer,
+
+25
+00:01:07.835 --> 00:01:09.655
+and I was helping it with math,
+
+26
+00:01:09.675 --> 00:01:12.335
+so it would give me this math problem, and it, it tested me.
+
+27
+00:01:12.335 --> 00:01:14.935
+First I had to pass a very difficult math exam.
+
+28
+00:01:15.565 --> 00:01:18.455
+Then I would look at these two prompts
+
+29
+00:01:18.515 --> 00:01:20.335
+and it would have me say, which one is better?
+
+30
+00:01:20.395 --> 00:01:22.455
+And then I would check over its math, and I would grade it
+
+31
+00:01:22.455 --> 00:01:24.135
+and I would tell it what it did wrong and how to improve.
+
+32
+00:01:24.555 --> 00:01:25.815
+And it got much, much better.
+
+33
+00:01:25.935 --> 00:01:28.215
+I came back to it, this, this winter break,
+
+34
+00:01:28.595 --> 00:01:30.415
+and I'm now helping it with image editing,
+
+35
+00:01:30.415 --> 00:01:31.575
+and it's fantastic at it.
+
+36
+00:01:31.575 --> 00:01:35.055
+It removes a pattern off of a couch, makes it a,
+
+37
+00:01:35.415 --> 00:01:37.175
+a plain white couch, and then adds any
+
+38
+00:01:37.175 --> 00:01:39.055
+pattern you want on top of it. It's doing great.
+
+39
+00:01:39.595 --> 00:01:42.335
+And it's like, I think Grok I saw recently XAI,
+
+40
+00:01:42.335 --> 00:01:43.375
+they're hiring for this too.
+
+41
+00:01:43.375 --> 00:01:44.935
+This seems to be, and they're,
+
+42
+00:01:44.935 --> 00:01:46.095
+they're paying good money, right?
+
+43
+00:01:46.095 --> 00:01:47.215
+These are like, and they're looking
+
+44
+00:01:47.215 --> 00:01:48.775
+to hire PhDs and professors.
+
+45
+00:01:48.775 --> 00:01:50.815
+They want really top, top experts
+
+46
+00:01:51.515 --> 00:01:53.735
+to extract human knowledge, right?
+
+47
+00:01:53.835 --> 00:01:54.935
+Put it into the ai.
+
+48
+00:01:55.115 --> 00:01:57.095
+Uh, and it's such a small drop in the bucket.
+
+49
+00:01:57.285 --> 00:01:59.335
+They're paying humans now, right?
+
+50
+00:01:59.855 --> 00:02:02.895
+Humans are like a little rounding error in the cost.
+
+51
+00:02:03.315 --> 00:02:06.215
+Um, so what, what have you learned about AI in doing that?
+
+52
+00:02:06.235 --> 00:02:08.855
+Do you, do you find that when you're using an ai, what,
+
+53
+00:02:08.855 --> 00:02:10.695
+what's your typical one that you prefer?
+
+54
+00:02:11.615 --> 00:02:13.275
+Cha g bt Cha g bt.
+
+55
+00:02:13.345 --> 00:02:14.875
+Have you found that it's, um,
+
+56
+00:02:15.345 --> 00:02:18.035
+math when you're dealing with it?
+
+57
+00:02:18.295 --> 00:02:20.195
+I'm just thinking like, when we're, we're professors, we,
+
+58
+00:02:20.195 --> 00:02:21.275
+we talk to students, you know,
+
+59
+00:02:21.495 --> 00:02:24.595
+and, uh, sometimes we get a different perspective of
+
+60
+00:02:24.985 --> 00:02:27.955
+what they're saying because we know the background.
+
+61
+00:02:28.055 --> 00:02:30.515
+So you now have the background of how the outlier,
+
+62
+00:02:30.515 --> 00:02:32.755
+it trains the ai probably grok, probably others.
+
+63
+00:02:33.335 --> 00:02:37.835
+Do you sense that, are you more comfortable with its BS
+
+64
+00:02:38.295 --> 00:02:40.155
+or do you sniff it out earlier,
+
+65
+00:02:40.655 --> 00:02:42.995
+or what, how has it changed your relationship with ai?
+
+66
+00:02:43.555 --> 00:02:45.475
+I think that with the math that I did a lot of,
+
+67
+00:02:45.555 --> 00:02:47.315
+I spent a lot of time realizing, wow,
+
+68
+00:02:47.735 --> 00:02:49.275
+AI is really bad at math.
+
+69
+00:02:49.945 --> 00:02:51.075
+This is really interesting.
+
+70
+00:02:51.295 --> 00:02:53.675
+And then I came to college right afterwards
+
+71
+00:02:53.695 --> 00:02:56.235
+and I quickly decided I was not a math major,
+
+72
+00:02:56.495 --> 00:02:58.235
+but all my friends that were doing math,
+
+73
+00:02:58.255 --> 00:03:00.965
+and they would use AI at office hours to help them
+
+74
+00:03:00.965 --> 00:03:02.845
+with their math and check with the TFS
+
+75
+00:03:02.845 --> 00:03:05.365
+and everything to, they were encouraged to use AI to help.
+
+76
+00:03:05.365 --> 00:03:08.765
+There were even AI chat box tools that were created
+
+77
+00:03:08.825 --> 00:03:11.445
+to help them as, um, tfs When,
+
+78
+00:03:11.445 --> 00:03:12.925
+when office hours were closed, was that
+
+79
+00:03:12.925 --> 00:03:14.365
+CS 50 or something else? This was
+
+80
+00:03:14.425 --> 00:03:15.605
+The math calculus.
+
+81
+00:03:15.705 --> 00:03:16.765
+Oh, oh, math, right. Okay. Yeah.
+
+82
+00:03:17.105 --> 00:03:19.845
+Um, and they were also struggling a
+
+83
+00:03:19.845 --> 00:03:21.045
+lot specifically with math.
+
+84
+00:03:21.045 --> 00:03:23.085
+There were a lot of issues. It wasn't always correct.
+
+85
+00:03:23.625 --> 00:03:26.525
+Um, but throughout the year, into spring semester
+
+86
+00:03:26.525 --> 00:03:28.445
+of my freshman year, it got much better.
+
+87
+00:03:28.745 --> 00:03:31.525
+And I think now too, AI is getting much better at math.
+
+88
+00:03:31.825 --> 00:03:32.885
+And who's
+
+89
+00:03:32.885 --> 00:03:35.965
+to say it wasn't All these people working on outlier ai,
+
+90
+00:03:37.545 --> 00:03:38.545
+We thank you for your service.
+
+91
+00:03:40.385 --> 00:03:44.565
+So I want to dig a little bit deeper into how do you do it
+
+92
+00:03:44.565 --> 00:03:47.605
+because, um, you know, reinforcement learning
+
+93
+00:03:48.305 --> 00:03:51.285
+or reinforcement learning based on human feedback is a,
+
+94
+00:03:51.285 --> 00:03:55.085
+is a big thing till November, 2025.
+
+95
+00:03:55.665 --> 00:03:56.725
+Um, something changed.
+
+96
+00:03:56.935 --> 00:03:58.405
+We'll talk about that in a, in a second.
+
+97
+00:03:58.785 --> 00:04:02.165
+But, uh, you know, um, I, I believe, well,
+
+98
+00:04:02.165 --> 00:04:03.605
+correct me if I'm wrong, I believe
+
+99
+00:04:03.605 --> 00:04:06.565
+what you're doing is reinforcing reinforcement learning
+
+100
+00:04:06.565 --> 00:04:09.965
+through, you know, human feedback where you give feedback
+
+101
+00:04:10.625 --> 00:04:14.365
+to, you know, basically the response of ai, um, and,
+
+102
+00:04:14.425 --> 00:04:16.565
+and say, you know, this is right and this is wrong.
+
+103
+00:04:17.425 --> 00:04:20.605
+One problem with ROHF is, you know,
+
+104
+00:04:20.605 --> 00:04:24.085
+we're focusing on the final output from the ai.
+
+105
+00:04:24.435 --> 00:04:26.525
+Okay? One plus one has to be two.
+
+106
+00:04:27.705 --> 00:04:30.205
+Um, for simple math problems, that's fine.
+
+107
+00:04:30.985 --> 00:04:32.285
+For complex problems.
+
+108
+00:04:32.545 --> 00:04:36.525
+Um, as human, we care more about the, the path we get there,
+
+109
+00:04:37.725 --> 00:04:40.465
+you know, not that we don't care about the destination,
+
+110
+00:04:40.465 --> 00:04:41.545
+we care about the destination,
+
+111
+00:04:41.565 --> 00:04:45.945
+but we care, I would argue a slightly more about the path,
+
+112
+00:04:45.945 --> 00:04:47.905
+because, you know, that's more generalizable.
+
+113
+00:04:47.965 --> 00:04:50.825
+We can solve similar problems with that.
+
+114
+00:04:51.525 --> 00:04:53.985
+So tell us a little bit more about,
+
+115
+00:04:54.125 --> 00:04:55.465
+you know, how did you do it?
+
+116
+00:04:55.645 --> 00:04:57.665
+Do you focus on the results
+
+117
+00:04:57.805 --> 00:04:59.425
+or the, you know, the calculation
+
+118
+00:04:59.645 --> 00:05:01.425
+or both or something like that?
+
+119
+00:05:02.275 --> 00:05:03.645
+Yeah, there were some of them
+
+120
+00:05:03.645 --> 00:05:05.205
+that would be a lot longer prompts.
+
+121
+00:05:05.205 --> 00:05:06.525
+They would walk me through everything they were doing,
+
+122
+00:05:06.785 --> 00:05:09.405
+and they would bold all the, the mathematical equations.
+
+123
+00:05:09.585 --> 00:05:11.565
+And then I would pick which, which of these is better?
+
+124
+00:05:11.585 --> 00:05:13.645
+Or like, follow through. Were there any mistakes throughout?
+
+125
+00:05:13.865 --> 00:05:15.205
+Um, it was really interesting
+
+126
+00:05:15.205 --> 00:05:17.925
+because some of them halfway through it would break
+
+127
+00:05:17.925 --> 00:05:20.605
+and be like, oh, wait, oopsies, let me restart.
+
+128
+00:05:20.765 --> 00:05:23.045
+I did something wrong. Sometimes it would take all the way
+
+129
+00:05:23.045 --> 00:05:24.125
+until the bottom, and then it would
+
+130
+00:05:24.125 --> 00:05:25.365
+say, actually, that was incorrect.
+
+131
+00:05:25.545 --> 00:05:26.965
+Or you could respond back to,
+
+132
+00:05:26.965 --> 00:05:29.125
+and you could be like, Hey, I think this is wrong.
+
+133
+00:05:29.125 --> 00:05:31.525
+And you'd be like, oh, you're a hundred percent correct,
+
+134
+00:05:31.585 --> 00:05:33.645
+Stella, let me start again.
+
+135
+00:05:33.715 --> 00:05:35.645
+Yeah. Um, and I think it's interesting too,
+
+136
+00:05:35.645 --> 00:05:37.005
+because I was worried
+
+137
+00:05:37.005 --> 00:05:38.845
+of doing the reinforcement learning on my own,
+
+138
+00:05:38.845 --> 00:05:39.965
+like what if I'm wrong?
+
+139
+00:05:40.305 --> 00:05:43.085
+But to my knowledge, they do the same, the same prompts
+
+140
+00:05:43.085 --> 00:05:44.845
+to a bunch of different people, and they combine it.
+
+141
+00:05:44.845 --> 00:05:46.405
+And then I think there was someone above me too
+
+142
+00:05:46.405 --> 00:05:48.365
+that was checking my work also.
+
+143
+00:05:48.865 --> 00:05:51.525
+Uh, but yeah, I think the process is really interesting.
+
+144
+00:05:51.965 --> 00:05:53.925
+I don't know much about all the different ais,
+
+145
+00:05:53.985 --> 00:05:56.245
+but I know there was one that my friend
+
+146
+00:05:56.245 --> 00:05:59.405
+who was studying math, like last year was looking at,
+
+147
+00:05:59.745 --> 00:06:02.125
+and she said that it would show you its thought process,
+
+148
+00:06:02.345 --> 00:06:03.925
+but it wouldn't be in English.
+
+149
+00:06:03.945 --> 00:06:05.765
+It would be all this stuff she couldn't read,
+
+150
+00:06:05.765 --> 00:06:07.645
+and it would show it on the screen, and then it would spit
+
+151
+00:06:07.645 --> 00:06:09.165
+out her correct answer at the end.
+
+152
+00:06:09.165 --> 00:06:10.245
+Right? So I,
+
+153
+00:06:10.305 --> 00:06:14.045
+before he wows us with the November announcement,
+
+154
+00:06:14.165 --> 00:06:15.245
+I think I know what it was,
+
+155
+00:06:15.705 --> 00:06:19.725
+but, um, uh, there's a thing that I go to, I actually,
+
+156
+00:06:19.945 --> 00:06:21.165
+I'm, I'm a weird person.
+
+157
+00:06:21.325 --> 00:06:24.125
+I go back and reread the same things over and over again.
+
+158
+00:06:24.705 --> 00:06:26.125
+And one of the things I'll go back
+
+159
+00:06:26.125 --> 00:06:29.565
+and reread every year to remind myself, you know, why I do
+
+160
+00:06:29.565 --> 00:06:30.885
+what I do, um,
+
+161
+00:06:31.145 --> 00:06:34.365
+is the graduation speech from Richard Feynman in
+
+162
+00:06:34.565 --> 00:06:36.125
+1974 at Caltech.
+
+163
+00:06:36.265 --> 00:06:38.085
+It seems really obscure, right?
+
+164
+00:06:38.425 --> 00:06:40.245
+But in there he talks about something called
+
+165
+00:06:40.575 --> 00:06:41.925
+Cargo Cult Science.
+
+166
+00:06:42.065 --> 00:06:43.925
+He was a physicist world class, you know,
+
+167
+00:06:44.055 --> 00:06:46.205
+world famous Nobel Prize winning physicist.
+
+168
+00:06:46.865 --> 00:06:51.755
+And he described, uh, in World War ii, the,
+
+169
+00:06:52.015 --> 00:06:53.235
+um, uh,
+
+170
+00:06:53.655 --> 00:06:57.315
+native population in the Philippines were watching planes
+
+171
+00:06:57.315 --> 00:07:01.075
+landing and unloading, you know, lots of supplies, things
+
+172
+00:07:01.075 --> 00:07:03.155
+that were really good to have during World War ii,
+
+173
+00:07:03.175 --> 00:07:04.195
+you know, middle of a war.
+
+174
+00:07:04.735 --> 00:07:07.435
+And so they started trying to create their own versions
+
+175
+00:07:07.435 --> 00:07:09.755
+of it, you know, these people living in the jungle.
+
+176
+00:07:09.935 --> 00:07:13.755
+So they would, uh, light fires along, you know, a, a,
+
+177
+00:07:13.915 --> 00:07:16.915
+a road, and then they would put sticks on their head
+
+178
+00:07:16.935 --> 00:07:19.995
+to look like the, the headgear that you wear, you know,
+
+179
+00:07:19.995 --> 00:07:22.595
+when you're, uh, directing traffic at an airport
+
+180
+00:07:22.595 --> 00:07:25.275
+or whatever, trying to simulate an airport hoping that one
+
+181
+00:07:25.275 --> 00:07:27.155
+of these planes would land, right?
+
+182
+00:07:27.855 --> 00:07:29.835
+And he called that cargo cult sign.
+
+183
+00:07:30.065 --> 00:07:34.785
+It's, it's that, um, a lot of science is actually done, uh,
+
+184
+00:07:35.005 --> 00:07:38.745
+in a performative way where it has all the trappings
+
+185
+00:07:38.765 --> 00:07:40.585
+and, you know, people wear the white coats
+
+186
+00:07:40.605 --> 00:07:42.905
+and they do all these things, um,
+
+187
+00:07:43.455 --> 00:07:47.625
+without really getting at the substance of it, the context,
+
+188
+00:07:48.125 --> 00:07:50.505
+all the foundational things you need to know
+
+189
+00:07:50.525 --> 00:07:53.505
+to really do science well, right?
+
+190
+00:07:53.845 --> 00:07:55.105
+And the problem with, um,
+
+191
+00:07:55.255 --> 00:07:58.345
+something like reinforcement learning is if it focuses just
+
+192
+00:07:58.345 --> 00:08:01.705
+on the output, then it's really kind of cargo cult science.
+
+193
+00:08:01.725 --> 00:08:04.905
+You're just training it to mimic what a human would do,
+
+194
+00:08:05.245 --> 00:08:07.185
+rather than getting into the process
+
+195
+00:08:07.495 --> 00:08:09.345
+that the human goes through to get there.
+
+196
+00:08:09.995 --> 00:08:12.265
+Right? There's no context for it.
+
+197
+00:08:12.885 --> 00:08:16.215
+Um, it's, it's interesting to, you know, to,
+
+198
+00:08:16.235 --> 00:08:17.255
+to think about it that way.
+
+199
+00:08:17.595 --> 00:08:18.855
+And that's always been the danger
+
+200
+00:08:18.925 --> 00:08:20.175
+with reinforcement learning.
+
+201
+00:08:20.555 --> 00:08:23.055
+We can train it to be really terrible. Yeah.
+
+202
+00:08:23.515 --> 00:08:25.735
+You know what I mean, Jay?
+
+203
+00:08:25.835 --> 00:08:26.895
+So now it's time for the
+
+204
+00:08:27.055 --> 00:08:28.335
+announcement. How, how does this change?
+
+205
+00:08:28.655 --> 00:08:29.855
+I have no announcement. You know,
+
+206
+00:08:29.925 --> 00:08:31.455
+it's not this none of my work.
+
+207
+00:08:31.955 --> 00:08:36.135
+But then, um, what I'm curious about is, you know, um,
+
+208
+00:08:37.615 --> 00:08:39.295
+apparently you're doing two things at once.
+
+209
+00:08:39.635 --> 00:08:43.935
+You're doing RHF, where you give you, you pick one
+
+210
+00:08:43.955 --> 00:08:45.655
+of one out of two.
+
+211
+00:08:46.315 --> 00:08:47.615
+Um, so that's basically
+
+212
+00:08:47.615 --> 00:08:49.775
+what we do when we care about the final results.
+
+213
+00:08:49.875 --> 00:08:51.335
+You know, one's better than the other.
+
+214
+00:08:51.955 --> 00:08:54.735
+And, and then you, if you use Chad GBT or GR or,
+
+215
+00:08:55.025 --> 00:08:56.525
+or Gemini, they, they, they ask you
+
+216
+00:08:56.525 --> 00:08:57.725
+to do that all the time, right?
+
+217
+00:08:58.065 --> 00:09:00.285
+Of course. You know, not on specific problems.
+
+218
+00:09:00.305 --> 00:09:02.805
+And that, and actually, I want to have a comment about
+
+219
+00:09:02.805 --> 00:09:04.165
+that in a se in a second,
+
+220
+00:09:05.025 --> 00:09:08.485
+but you know, this, this new thing people are, uh, uh,
+
+221
+00:09:08.625 --> 00:09:11.565
+are working on, that's, that's quite different.
+
+222
+00:09:11.955 --> 00:09:14.005
+Well, they, and, and,
+
+223
+00:09:14.145 --> 00:09:17.205
+and surprisingly you are already doing that in 2024,
+
+224
+00:09:17.345 --> 00:09:19.205
+is you would jump in the reasoning process
+
+225
+00:09:19.345 --> 00:09:20.685
+and say, this part is wrong.
+
+226
+00:09:21.105 --> 00:09:24.165
+Do not go beyond that and, and, and fix that part
+
+227
+00:09:24.165 --> 00:09:25.365
+before you move forward.
+
+228
+00:09:25.945 --> 00:09:30.905
+So, you know, it's, it's very hard to do, I don't know,
+
+229
+00:09:31.485 --> 00:09:34.585
+um, this particular company or how do they do that?
+
+230
+00:09:34.585 --> 00:09:37.145
+Because it's, it's very hard to do for two reasons.
+
+231
+00:09:37.925 --> 00:09:39.225
+The most important thing,
+
+232
+00:09:39.325 --> 00:09:42.545
+the most expensive thing right now we have, when we try
+
+233
+00:09:42.545 --> 00:09:46.385
+to train any kind of ai, any kind of model is, you know,
+
+234
+00:09:47.475 --> 00:09:51.375
+uh, good quality annotated data, basically
+
+235
+00:09:52.015 --> 00:09:53.135
+whatever you are providing, right?
+
+236
+00:09:53.165 --> 00:09:55.535
+This is wrong. This is right. Don't go this way.
+
+237
+00:09:56.075 --> 00:09:58.815
+Um, that's, that's very hard to obtain. You know?
+
+238
+00:09:58.995 --> 00:10:01.455
+Um, you say it's a fraction of human cost,
+
+239
+00:10:01.595 --> 00:10:04.095
+but it's human cost is human cost, right?
+
+240
+00:10:04.235 --> 00:10:06.255
+You know, you, you are asking human to annotate that you,
+
+241
+00:10:06.255 --> 00:10:07.335
+you're paying human cost.
+
+242
+00:10:07.835 --> 00:10:11.645
+So, um, the, the main thing about
+
+243
+00:10:11.645 --> 00:10:13.165
+that is it doesn't scale.
+
+244
+00:10:13.745 --> 00:10:16.805
+So coming back to my earlier comment, why math and,
+
+245
+00:10:16.865 --> 00:10:20.165
+and by extension, why coding, right?
+
+246
+00:10:20.215 --> 00:10:22.725
+These are the two things we care a lot about
+
+247
+00:10:22.725 --> 00:10:24.165
+using AI right now.
+
+248
+00:10:24.345 --> 00:10:27.005
+And, and actually I would argue more coding than than math
+
+249
+00:10:27.255 --> 00:10:28.765
+right now, because, you know,
+
+250
+00:10:29.255 --> 00:10:33.765
+there are two interesting thing, um, there, you know, the,
+
+251
+00:10:34.065 --> 00:10:35.725
+if you look at them, they have this,
+
+252
+00:10:35.995 --> 00:10:39.965
+they have very similar nature of, you know, these two
+
+253
+00:10:40.925 --> 00:10:43.695
+cluster of problems, math and coding.
+
+254
+00:10:43.695 --> 00:10:45.735
+They both focus on logic, right?
+
+255
+00:10:45.875 --> 00:10:49.495
+And then they both have, I would,
+
+256
+00:10:49.615 --> 00:10:51.255
+I don't wanna use the word deterministic,
+
+257
+00:10:51.395 --> 00:10:54.015
+but they have definitive answers.
+
+258
+00:10:54.205 --> 00:10:57.095
+Objective, at least objective, yes. That's the better word.
+
+259
+00:10:57.395 --> 00:10:59.375
+So basically, you know, you look at, you know,
+
+260
+00:10:59.615 --> 00:11:00.855
+whatever code AI generate
+
+261
+00:11:01.035 --> 00:11:03.735
+or whatever, the mass problem, you get an answer
+
+262
+00:11:04.115 --> 00:11:07.015
+and you can easily verify, okay, this is three,
+
+263
+00:11:07.045 --> 00:11:10.695
+this should be three, you get 2.999, that's wrong, right?
+
+264
+00:11:10.955 --> 00:11:12.415
+Or, or this code doesn't work,
+
+265
+00:11:12.675 --> 00:11:14.255
+it breaks in the middle, right?
+
+266
+00:11:14.515 --> 00:11:18.215
+So, so that's something, you know, um, we, we,
+
+267
+00:11:18.275 --> 00:11:20.845
+we pick these domains, not that
+
+268
+00:11:20.845 --> 00:11:23.405
+because they're extremely interesting, just
+
+269
+00:11:23.405 --> 00:11:25.365
+because they're very easy to verify.
+
+270
+00:11:25.425 --> 00:11:29.725
+We are, we have much lower human dependence
+
+271
+00:11:30.505 --> 00:11:32.405
+on, on these, these problems.
+
+272
+00:11:33.345 --> 00:11:37.885
+But, you know, math actually goes beyond that.
+
+273
+00:11:38.065 --> 00:11:40.645
+To me, math is always the language of logic.
+
+274
+00:11:41.265 --> 00:11:45.565
+So that means you have to trace back from the final results
+
+275
+00:11:45.785 --> 00:11:47.485
+to, you know, the process you're doing.
+
+276
+00:11:47.745 --> 00:11:49.845
+So most of, you know, and, and,
+
+277
+00:11:49.945 --> 00:11:51.965
+and that's, you know, to a, to a very
+
+278
+00:11:52.685 --> 00:11:54.525
+relevant thing right now is people are saying
+
+279
+00:11:54.695 --> 00:11:55.725
+benchmarks are dead.
+
+280
+00:11:56.465 --> 00:11:57.865
+I don't know if you guys heard about that.
+
+281
+00:11:58.285 --> 00:12:00.425
+So, um, you know, 'cause of leakage
+
+282
+00:12:00.425 --> 00:12:04.905
+or what, um, not really leakage it well in,
+
+283
+00:12:04.905 --> 00:12:05.945
+in a sense, leakage.
+
+284
+00:12:06.165 --> 00:12:10.345
+So, um, with this new reinforcement learning, what they do,
+
+285
+00:12:10.375 --> 00:12:15.145
+what these, um, companies do is they totally abandon RIHF.
+
+286
+00:12:15.925 --> 00:12:18.185
+So what they do is they feed benchmark questions
+
+287
+00:12:18.565 --> 00:12:19.985
+to the models in pre-training.
+
+288
+00:12:21.345 --> 00:12:23.125
+And then since a lot
+
+289
+00:12:23.125 --> 00:12:25.405
+of people are working on these benchmark questions,
+
+290
+00:12:25.555 --> 00:12:28.965
+they already have annotated reasoning process, step one,
+
+291
+00:12:28.965 --> 00:12:30.365
+step two, step three, right?
+
+292
+00:12:31.065 --> 00:12:34.285
+So now they, you know, if you look at any model,
+
+293
+00:12:34.355 --> 00:12:36.365
+they're in the nineties on any
+
+294
+00:12:36.365 --> 00:12:37.765
+benchmark. So we just now rent.
+
+295
+00:12:37.945 --> 00:12:40.645
+So we just set up an arms race between the, uh,
+
+296
+00:12:40.905 --> 00:12:43.645
+the benchmarks and the models. Is that what we just did?
+
+297
+00:12:43.995 --> 00:12:45.805
+Yeah. There's no benchmarks anymore. That's,
+
+298
+00:12:45.805 --> 00:12:47.165
+That's my point. Yeah.
+
+299
+00:12:47.165 --> 00:12:49.765
+There's no arms race, there's just models, arms race.
+
+300
+00:12:49.785 --> 00:12:51.485
+If you come out, I think your point, if you come out
+
+301
+00:12:51.485 --> 00:12:53.685
+with a better benchmark, right, that could be useful.
+
+302
+00:12:53.685 --> 00:12:55.285
+If it's not in the training, well,
+
+303
+00:12:55.285 --> 00:12:56.365
+there's no more benchmark.
+
+304
+00:12:56.585 --> 00:12:58.445
+So what we're talking about is demand
+
+305
+00:12:58.765 --> 00:12:59.885
+specific, uh, evaluation.
+
+306
+00:13:00.945 --> 00:13:03.165
+The general benchmarks no longer exist,
+
+307
+00:13:03.705 --> 00:13:05.845
+but, you know, if you look at these model releases,
+
+308
+00:13:05.845 --> 00:13:09.165
+you'll see, like I was saying, you know, you'll see all
+
+309
+00:13:09.165 --> 00:13:10.365
+of them scoring in the nineties.
+
+310
+00:13:10.365 --> 00:13:14.885
+Mm-hmm. Right. Well, thanks Ella. Yes. Thanks to Ella.
+
+311
+00:13:15.505 --> 00:13:18.725
+So I think my long winding point getting is,
+
+312
+00:13:19.085 --> 00:13:22.885
+I think you were the, I would say, uh,
+
+313
+00:13:23.195 --> 00:13:25.445
+leading the trend where, you know,
+
+314
+00:13:25.825 --> 00:13:29.245
+now the industry is moving to that trend is focusing on the,
+
+315
+00:13:29.465 --> 00:13:32.865
+the process rather than, you know, the, the, the product.
+
+316
+00:13:33.085 --> 00:13:36.385
+And, and that will give us a lot of possibilities.
+
+317
+00:13:36.395 --> 00:13:37.825
+Think about that. We don't have
+
+318
+00:13:37.825 --> 00:13:39.665
+to focus on math or coding anymore.
+
+319
+00:13:39.805 --> 00:13:42.505
+We can focus on your, your daily workflows
+
+320
+00:13:42.505 --> 00:13:44.505
+and things like that, because you can say,
+
+321
+00:13:44.735 --> 00:13:46.545
+this is not how I do things.
+
+322
+00:13:47.695 --> 00:13:50.085
+Right. That's, you know, I, I would love
+
+323
+00:13:50.085 --> 00:13:51.685
+to hear your opinion on that.
+
+324
+00:13:52.025 --> 00:13:53.965
+You know, if you agree, like, you know
+
+325
+00:13:53.965 --> 00:13:55.885
+how you do your college study right now,
+
+326
+00:13:55.885 --> 00:13:59.005
+you can use ai not just to solve a, a, a, a,
+
+327
+00:13:59.125 --> 00:14:01.565
+a specific problem, but actually look at the,
+
+328
+00:14:01.565 --> 00:14:03.725
+the whole process and say, this is not
+
+329
+00:14:03.865 --> 00:14:05.845
+how I do things. How about that?
+
+330
+00:14:06.395 --> 00:14:09.525
+Yeah. I used Che to help me study for some of my exams.
+
+331
+00:14:09.585 --> 00:14:11.885
+It was great. 'cause so many materials are online.
+
+332
+00:14:12.105 --> 00:14:13.205
+So I submitted it all
+
+333
+00:14:13.505 --> 00:14:15.645
+and then I had it create a tracker for me,
+
+334
+00:14:15.645 --> 00:14:17.205
+and it would quiz me throughout each topic.
+
+335
+00:14:17.445 --> 00:14:19.005
+I would have it explained to me very simply,
+
+336
+00:14:19.265 --> 00:14:21.525
+and then I would say, okay, give me a live tracker.
+
+337
+00:14:21.825 --> 00:14:23.005
+So I'd do like an hour of work
+
+338
+00:14:23.005 --> 00:14:25.205
+and be like, okay, Stella, you have 30%
+
+339
+00:14:25.225 --> 00:14:27.365
+of your entire class mastered.
+
+340
+00:14:27.425 --> 00:14:30.245
+I'd be like, great. Sounds fantastic.
+
+341
+00:14:30.995 --> 00:14:32.205
+Yeah, I think it helps a lot.
+
+342
+00:14:32.205 --> 00:14:33.845
+And I would talk to her, I'd be like, okay, I don't,
+
+343
+00:14:33.845 --> 00:14:35.285
+I want a five question quiz
+
+344
+00:14:35.285 --> 00:14:36.965
+after we do 30 minutes of review,
+
+345
+00:14:37.145 --> 00:14:39.325
+and then if I get any wrong, I want you to ask me again.
+
+346
+00:14:39.505 --> 00:14:42.245
+And it was great. I think my, my learning was
+
+347
+00:14:42.265 --> 00:14:43.405
+so personalized
+
+348
+00:14:43.665 --> 00:14:46.005
+and I was able to, to use it whenever I wanted.
+
+349
+00:14:46.005 --> 00:14:48.045
+There were no office hours I was working around.
+
+350
+00:14:48.505 --> 00:14:50.525
+Um, yeah, I think it's, I think it's getting much better.
+
+351
+00:14:51.065 --> 00:14:53.005
+Better. That's great. And, and, and, you know,
+
+352
+00:14:53.425 --> 00:14:56.125
+and Phil, this is something we were talking about, I think,
+
+353
+00:14:56.125 --> 00:14:58.965
+you know, with customized, um, workflows
+
+354
+00:14:58.965 --> 00:15:00.485
+and things like that, you know, building
+
+355
+00:15:00.485 --> 00:15:01.685
+through agent skills
+
+356
+00:15:01.745 --> 00:15:05.125
+and things like that, um, I think we are more focusing more
+
+357
+00:15:05.125 --> 00:15:08.245
+and more on how we do things rather than what did
+
+358
+00:15:08.245 --> 00:15:09.245
+We do? Yeah.
+
+359
+00:15:09.245 --> 00:15:09.765
+I have one
+
+360
+00:15:09.885 --> 00:15:11.125
+more question for still, but I think you Yeah,
+
+361
+00:15:11.125 --> 00:15:12.325
+I was just gonna say, this gets back
+
+362
+00:15:12.325 --> 00:15:13.845
+to the cult cargo cult Yeah.
+
+363
+00:15:13.845 --> 00:15:15.645
+Stuff I was talking about with the Cargo cult.
+
+364
+00:15:15.665 --> 00:15:16.805
+All they saw was the result,
+
+365
+00:15:16.805 --> 00:15:18.925
+and they're trying to replicate the result without
+
+366
+00:15:18.925 --> 00:15:21.525
+understanding the process that got there, which is exactly
+
+367
+00:15:21.525 --> 00:15:22.565
+what Jay was talking about.
+
+368
+00:15:22.625 --> 00:15:24.925
+So I I thought it was good, Lena. Anyway. Yeah,
+
+369
+00:15:24.985 --> 00:15:25.985
+No, that's perfect.
+
+370
+00:15:26.025 --> 00:15:27.325
+Uh, but that's basically it.
+
+371
+00:15:27.465 --> 00:15:29.605
+You know, before it was like the cargo cult.
+
+372
+00:15:29.605 --> 00:15:32.725
+They were trying to replicate people, uh, people's behavior
+
+373
+00:15:32.865 --> 00:15:35.285
+by giving them, you know, closed-end questions
+
+374
+00:15:35.285 --> 00:15:37.885
+and just trying to predict what the person would do
+
+375
+00:15:37.885 --> 00:15:39.205
+and then match the prediction.
+
+376
+00:15:39.425 --> 00:15:41.285
+It does make you wonder if the we're we're trying
+
+377
+00:15:41.285 --> 00:15:42.525
+to make AI understand, right?
+
+378
+00:15:42.525 --> 00:15:43.725
+Yeah. Before it clearly did not.
+
+379
+00:15:43.725 --> 00:15:45.685
+And it was doing this cargo cult stuff, but it just,
+
+380
+00:15:45.745 --> 00:15:48.005
+The whole raft of con, you know,
+
+381
+00:15:48.245 --> 00:15:49.925
+questions about does AI have a soul
+
+382
+00:15:49.945 --> 00:15:51.485
+and all this other kind of stuff that, you know,
+
+383
+00:15:52.025 --> 00:15:53.285
+we talk about elsewhere, I guess.
+
+384
+00:15:53.285 --> 00:15:56.045
+Yeah. But, um, uh, I just think it's interesting
+
+385
+00:15:56.245 --> 00:15:57.445
+'cause now we're starting to get there.
+
+386
+00:15:57.445 --> 00:16:01.045
+This is where I think, uh, AI really becomes useful.
+
+387
+00:16:01.045 --> 00:16:02.965
+If all it does is just replicate us Yes.
+
+388
+00:16:03.025 --> 00:16:06.365
+Or make a, a, you know, a better, predictable version of us,
+
+389
+00:16:06.395 --> 00:16:07.965
+then it's not actually that good.
+
+390
+00:16:08.045 --> 00:16:09.685
+I want something that actually does
+
+391
+00:16:09.685 --> 00:16:10.925
+things that we don't. Yeah.
+
+392
+00:16:10.925 --> 00:16:12.325
+And that's what I wanna ask you about Stella.
+
+393
+00:16:12.465 --> 00:16:15.245
+Um, everything Jane, Chris just said
+
+394
+00:16:15.435 --> 00:16:17.485
+that the objective stuff is essentially
+
+395
+00:16:17.485 --> 00:16:18.645
+solved or close to solved.
+
+396
+00:16:18.825 --> 00:16:23.365
+Um, but you use AI personally, uh, also
+
+397
+00:16:23.425 --> 00:16:24.685
+for creative writing.
+
+398
+00:16:25.265 --> 00:16:26.725
+Uh, of course you're writing it,
+
+399
+00:16:27.025 --> 00:16:29.365
+but you use AI as a tool, as a helper.
+
+400
+00:16:29.555 --> 00:16:31.885
+Talk about that process. Where's not objective?
+
+401
+00:16:32.265 --> 00:16:33.845
+It needs to understand deeply the
+
+402
+00:16:33.845 --> 00:16:35.205
+characters and everything you're building.
+
+403
+00:16:35.545 --> 00:16:36.645
+Um, what, what is that like?
+
+404
+00:16:37.565 --> 00:16:40.205
+I, yeah, I think that as a, as a writer, it's kind
+
+405
+00:16:40.205 --> 00:16:41.285
+of scary sometimes.
+
+406
+00:16:41.505 --> 00:16:42.565
+So I like that.
+
+407
+00:16:42.835 --> 00:16:45.525
+It's kind of silly, but my first reader sometimes is chat
+
+408
+00:16:45.605 --> 00:16:46.845
+GPT, and I send it a paragraph
+
+409
+00:16:46.845 --> 00:16:48.445
+and I'm like, how does this make you feel?
+
+410
+00:16:48.445 --> 00:16:50.285
+What are you, what are you taking away from it?
+
+411
+00:16:50.665 --> 00:16:53.125
+Um, I also ask it various questions, like, okay,
+
+412
+00:16:53.125 --> 00:16:55.165
+like compare this to other books in the market.
+
+413
+00:16:55.385 --> 00:16:57.885
+Is this something that is unique? Has this been done before?
+
+414
+00:16:58.345 --> 00:17:00.005
+It saves me a lot of research time.
+
+415
+00:17:00.425 --> 00:17:02.845
+And also I really like it for like, okay, like,
+
+416
+00:17:02.855 --> 00:17:03.885
+pitch me this book.
+
+417
+00:17:03.885 --> 00:17:05.325
+Like, make me want to read it.
+
+418
+00:17:05.585 --> 00:17:07.645
+So there's kind of a way that it, like, it twists.
+
+419
+00:17:07.685 --> 00:17:09.645
+I use it to help me think through things.
+
+420
+00:17:10.005 --> 00:17:11.925
+I also say like, okay, like, this is how I'm thinking.
+
+421
+00:17:11.925 --> 00:17:14.765
+The ending came across. How did, how did you figure it out?
+
+422
+00:17:14.765 --> 00:17:17.365
+Because I think that writing could be really emotional
+
+423
+00:17:17.365 --> 00:17:19.285
+and interpretive, and I think that it's nice
+
+424
+00:17:19.525 --> 00:17:20.845
+to have kind of a more objective.
+
+425
+00:17:20.925 --> 00:17:21.805
+I know it's gonna tell me like,
+
+426
+00:17:21.925 --> 00:17:22.925
+sella, your writing is fantastic.
+
+427
+00:17:23.245 --> 00:17:24.565
+You're the best writer I've ever seen.
+
+428
+00:17:25.145 --> 00:17:27.685
+Um, but I do think that there is something useful there
+
+429
+00:17:27.685 --> 00:17:30.925
+where I, I also really like, I feed it my whole thing
+
+430
+00:17:30.925 --> 00:17:32.685
+and it reads like a hundred pages.
+
+431
+00:17:32.745 --> 00:17:34.405
+And it's like, and then I'm like, okay, tell me your,
+
+432
+00:17:34.405 --> 00:17:35.885
+like three favorite quotes.
+
+433
+00:17:36.185 --> 00:17:38.365
+And then in like five seconds I get like, sell.
+
+434
+00:17:38.525 --> 00:17:39.885
+I really liked this line.
+
+435
+00:17:40.145 --> 00:17:42.685
+And there's just something about it that makes me realize,
+
+436
+00:17:42.715 --> 00:17:44.285
+like, I like look back through it.
+
+437
+00:17:44.465 --> 00:17:46.165
+And it's just kind of another eye on things.
+
+438
+00:17:46.405 --> 00:17:49.420
+I think that I personally wouldn't use it to write for me,
+
+439
+00:17:49.420 --> 00:17:51.525
+because I really like my voice and the strength that I have
+
+440
+00:17:51.525 --> 00:17:52.885
+and the flow that I get through it.
+
+441
+00:17:53.105 --> 00:17:55.125
+But I do like it as kind of like a first reader
+
+442
+00:17:55.185 --> 00:17:57.765
+and kind of like my first agent pitching it back to me.
+
+443
+00:17:58.815 --> 00:18:01.535
+I have used some AI to generate new stories
+
+444
+00:18:01.995 --> 00:18:03.255
+for my favorite authors, and
+
+445
+00:18:03.555 --> 00:18:05.615
+for the last three years it's sucked, but maybe
+
+446
+00:18:05.665 --> 00:18:07.455
+after November 20, 25 or whatever.
+
+447
+00:18:07.555 --> 00:18:09.215
+But now it's gotten really good.
+
+448
+00:18:09.215 --> 00:18:10.495
+Like they're interesting stories.
+
+449
+00:18:10.715 --> 00:18:13.215
+Um, but you don't wanna use that in that way?
+
+450
+00:18:14.495 --> 00:18:15.595
+Not, not for me. Yeah.
+
+451
+00:18:17.085 --> 00:18:19.445
+I mean, I'm, I'm the best writer chesed has ever seen, so
+
+452
+00:18:20.825 --> 00:18:21.965
+I'm not too worried about it.
+
+453
+00:18:24.185 --> 00:18:25.485
+Oh, that's great. Awesome.
+
+454
+00:18:25.715 --> 00:18:29.085
+Yeah. I would love to ask a question about your,
+
+455
+00:18:29.085 --> 00:18:30.085
+your college study.
+
+456
+00:18:30.425 --> 00:18:33.845
+Um, because at on this campus, you know, of course,
+
+457
+00:18:33.905 --> 00:18:38.805
+you know, we're not, um, we, we we're looking for,
+
+458
+00:18:38.985 --> 00:18:40.285
+you know, basically solutions
+
+459
+00:18:40.305 --> 00:18:41.925
+or examples that we can follow.
+
+460
+00:18:42.425 --> 00:18:45.565
+Um, one of the thing is the AI policy
+
+461
+00:18:46.375 --> 00:18:49.485
+using in your college study in different courses.
+
+462
+00:18:50.145 --> 00:18:51.605
+So, um, be,
+
+463
+00:18:51.605 --> 00:18:53.805
+before I ask you, let me, let me specify what,
+
+464
+00:18:53.805 --> 00:18:55.725
+what I'm asking to save you some time.
+
+465
+00:18:56.105 --> 00:18:59.925
+Um, you know, for example, in another school I know, um, uh,
+
+466
+00:19:00.065 --> 00:19:04.565
+you know, uh, their policy is AI is either a big nono
+
+467
+00:19:05.145 --> 00:19:08.405
+or it's okay, you can use it or you have to use it.
+
+468
+00:19:09.705 --> 00:19:13.955
+So they, they divided all their courses, you know, not,
+
+469
+00:19:14.095 --> 00:19:16.475
+not only just, you know, computer related courses,
+
+470
+00:19:16.495 --> 00:19:18.675
+coding related courses, every course on,
+
+471
+00:19:18.675 --> 00:19:21.235
+on their campus into these three categories.
+
+472
+00:19:21.355 --> 00:19:23.755
+I might be oversimplifying, but you get an idea.
+
+473
+00:19:24.415 --> 00:19:26.995
+So do you experience something similar to
+
+474
+00:19:26.995 --> 00:19:28.155
+that or very different?
+
+475
+00:19:29.235 --> 00:19:31.035
+I, most of mine are big. No-no.
+
+476
+00:19:31.035 --> 00:19:33.075
+And they say that right as you walk into the lecture hall,
+
+477
+00:19:33.095 --> 00:19:35.315
+day one, they're like, do not use Chad GBT
+
+478
+00:19:35.315 --> 00:19:36.355
+or any form of ai.
+
+479
+00:19:36.715 --> 00:19:39.475
+I did take this one class that it was recommended.
+
+480
+00:19:39.775 --> 00:19:43.435
+It was about AI and ethics, and we had three writings.
+
+481
+00:19:43.435 --> 00:19:44.715
+We had to do no final exam.
+
+482
+00:19:45.255 --> 00:19:48.115
+And for each writing, we were allowed to use as much AI
+
+483
+00:19:48.115 --> 00:19:49.155
+as we wanted, but we had
+
+484
+00:19:49.155 --> 00:19:51.395
+to at the top give an AI usage statement
+
+485
+00:19:51.695 --> 00:19:53.035
+and say how much we used.
+
+486
+00:19:53.295 --> 00:19:54.955
+And I think that was a really interesting process
+
+487
+00:19:54.955 --> 00:19:56.835
+because you sit, I had two lectures a week,
+
+488
+00:19:56.835 --> 00:19:59.795
+and we would learn about AI and the ethical standpoints.
+
+489
+00:19:59.795 --> 00:20:02.835
+We would learn first through like all these ethical ways
+
+490
+00:20:02.935 --> 00:20:04.275
+to view everything ever.
+
+491
+00:20:04.335 --> 00:20:05.555
+And then we would throw in AI
+
+492
+00:20:05.555 --> 00:20:06.595
+and then we would make a blend.
+
+493
+00:20:06.935 --> 00:20:08.195
+And I think it was really interesting
+
+494
+00:20:08.195 --> 00:20:09.635
+to learn about all the ethics
+
+495
+00:20:09.655 --> 00:20:11.715
+and the way that philosophers have thought years
+
+496
+00:20:11.715 --> 00:20:13.835
+before ai, what people are saying now.
+
+497
+00:20:14.175 --> 00:20:15.835
+Um, and then to kind of create a piece
+
+498
+00:20:15.835 --> 00:20:17.035
+of writing based on the class.
+
+499
+00:20:17.295 --> 00:20:20.635
+It was also really short. We were capped at like 650 words.
+
+500
+00:20:21.475 --> 00:20:24.885
+Very good. So if, say your school shift
+
+501
+00:20:24.905 --> 00:20:27.525
+to the model I just described, do you think
+
+502
+00:20:27.525 --> 00:20:30.725
+that will help your learning or hinder your learning?
+
+503
+00:20:31.555 --> 00:20:34.445
+Meaning, you know, you, you, you're encouraged in in some
+
+504
+00:20:34.445 --> 00:20:36.925
+of your classes, not just one, some of your classes, you,
+
+505
+00:20:36.925 --> 00:20:38.565
+you're required to use ai.
+
+506
+00:20:38.955 --> 00:20:42.725
+Some of that is okay, it's not either encourage
+
+507
+00:20:42.725 --> 00:20:45.365
+or discourage and some of them still big. No-no.
+
+508
+00:20:45.795 --> 00:20:47.365
+Yeah, I think that model sounds great.
+
+509
+00:20:47.995 --> 00:20:50.165
+Okay. I'm a big fan. Yeah.
+
+510
+00:20:51.125 --> 00:20:54.025
+It actually gets back to the, uh, uh, reinforcement learning
+
+511
+00:20:54.215 --> 00:20:55.465
+that we were just talking about.
+
+512
+00:20:55.775 --> 00:20:58.785
+It's that by adding that extra piece where you have
+
+513
+00:20:58.785 --> 00:21:02.185
+to explain how you use the ai, uh, to, you know,
+
+514
+00:21:02.185 --> 00:21:05.025
+to get the work done, again, you're providing process.
+
+515
+00:21:05.125 --> 00:21:07.385
+You're providing that journey that's in there
+
+516
+00:21:07.385 --> 00:21:08.905
+that Jay says is so important,
+
+517
+00:21:09.445 --> 00:21:12.185
+rather than just focusing on direct output.
+
+518
+00:21:12.645 --> 00:21:14.825
+You know what I mean? Yeah, yeah. The final result.
+
+519
+00:21:15.295 --> 00:21:16.865
+It's how you get there that matters, right.
+
+520
+00:21:17.045 --> 00:21:19.545
+And particularly if you're learning to be a writer, you,
+
+521
+00:21:19.545 --> 00:21:21.265
+you need to be able to be in control of that process
+
+522
+00:21:21.445 --> 00:21:24.345
+or else you're not really creating, you're just adapting.
+
+523
+00:21:24.815 --> 00:21:26.385
+Yeah, a hundred percent. Yep.
+
+524
+00:21:26.575 --> 00:21:28.665
+Awesome. Well, thank you Stella, for joining us.
+
+525
+00:21:28.825 --> 00:21:30.345
+I hope you enjoyed this episode.
+
+526
+00:21:30.365 --> 00:21:32.985
+That's, uh, what I liked about it is we went from very
+
+527
+00:21:32.985 --> 00:21:34.585
+technical to very abstract.
+
+528
+00:21:35.005 --> 00:21:37.145
+Um, and ultimately it was all about
+
+529
+00:21:37.145 --> 00:21:38.825
+what you guys were talking about, the generalization,
+
+530
+00:21:38.925 --> 00:21:41.785
+how outlier ai, you train it to generalize
+
+531
+00:21:41.845 --> 00:21:43.225
+how you teach it yourself.
+
+532
+00:21:43.225 --> 00:21:44.345
+You train it to generalize.
+
+533
+00:21:44.365 --> 00:21:46.545
+We want to generalize our knowledge, uh,
+
+534
+00:21:46.545 --> 00:21:48.065
+and we really appreciate your insights today.
+
+535
+00:21:48.065 --> 00:21:49.985
+Thank you Stella, and happy birthday tomorrow. Thanks
+
+536
+00:21:49.985 --> 00:21:50.985
+For having me.
+
+537
+00:21:51.205 --> 00:21:51.945
+Thanks guys.
